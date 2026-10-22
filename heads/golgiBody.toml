@@ -1,0 +1,17 @@
+# Auto-published by membrane bus counter-rotation
+# This file is owned exclusively by this gate. No other gate writes here.
+# Gate: golgiBody | Updated: 2026-10-20T22:32:08Z
+
+[meta]
+gate = "golgiBody"
+updated = "2026-10-20T22:32:08Z"
+
+[health]
+blood_pressure = 0.1364
+aperture = 0.446
+maturity = 0.144
+bus_pulse = 701
+condition = "hypotension"
+
+[heads]
+membrane = "765264b70240"
