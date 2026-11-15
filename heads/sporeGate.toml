@@ -1,0 +1,23 @@
+# Auto-published by membrane temporal.cascade --publish-freshness
+# This file is owned exclusively by this gate. No other gate writes here.
+# Gate: sporeGate | Updated: 2026-11-15T23:16:53Z
+
+[meta]
+gate = "sporeGate"
+updated = "2026-11-15T23:16:53Z"
+
+[heads]
+barraCuda = "052325760ce2871093ac30321935c282e3970d8e"
+bearDog = "19fb0f773ad8c872ce8a1c2a680e5fe6e5f9387c"
+biomeOS = "12ac066616b85a7f5a8f119ffd2389cf02142647"
+cellMembrane = "b7184498547f15e24ce598ddf3c186d5401c15b4"
+coralReef = "1b8793062adc2390021eb383317de9f0462a8af2"
+loamSpine = "db435261684c3e6db1b0b7983e2365b038c5cd23"
+nestGate = "c7b76caf4eca0667d7d6dda46f8747293aaa3e59"
+petalTongue = "9363f5c00c15e6042b82b7e3a9c24fe59b8be0ed"
+rhizoCrypt = "eff7b3cae47f22f7199427d6eaece33295447aec"
+skunkBat = "2bbe5ca3f0725c67c6b17623b968e836fe271e64"
+songBird = "b8a43f7f8679e23ba0f121dabb14196148a5e2c9"
+squirrel = "9379867c965397fe655ef79bc84b391e87c47692"
+sweetGrass = "29a4421c5332746cf4ee63027b26ce17ec983bdf"
+toadStool = "924b0dccb184d19dc86158cd2ba6de49873cf37d"
