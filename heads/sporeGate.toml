@@ -1,10 +1,10 @@
 # Auto-published by membrane temporal.cascade --publish-freshness
 # This file is owned exclusively by this gate. No other gate writes here.
-# Gate: sporeGate | Updated: 2026-11-17T13:45:14Z
+# Gate: sporeGate | Updated: 2026-11-17T14:00:07Z
 
 [meta]
 gate = "sporeGate"
-updated = "2026-11-17T13:45:14Z"
+updated = "2026-11-17T14:00:07Z"
 
 [heads]
 barraCuda = "acdff1d86be39791f9e3d38371c082bd732c7332"
