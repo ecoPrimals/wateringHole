@@ -432,9 +432,41 @@ A family name in a discovery tag or a capability response is a claim: anyone on 
 | **Family signing key** | The family's root, used only at enrolment | Yes |
 | **Anchor** — the public half of the family signing key | Every member | No |
 | **Device key** — Ed25519, `key_id = "lineage"`, `purpose = "family-proof"`, kept inside the device's security provider | One device | Yes (never leaves the provider) |
-| **Lineage certificate** — the family signing key's signature over the device's public key (`genetic.sign_lineage_certificate`) | The device; shown to anyone | No |
+| **Lineage certificate** — a signature over the device's public key, by the family signing key or by a device that holds the right to enroll | The device; shown to anyone | No |
+| **Enroller certificate** — a second certificate for the same device key that carries the right to enroll others, with an end date | The enrolling device; shown to anyone | No |
 
-Certificate fields: `version`, `family_id`, `depth`, `issued_at`, `parent_device_id`, `parent_public_key`, `parent_signature`, `child_device_id`, `child_public_key`. The anchor equals `parent_public_key`.
+### Certificates
+
+Two versions are in use. Both name a parent (the signer) and a child (the device).
+
+| | Version 1 | Version 2 |
+|---|---|---|
+| Signed by | The family signing key only (`genetic.sign_lineage_certificate`) | The family signing key, or a device with the right to enroll |
+| Checked with | `genetic.verify_lineage_certificate` | `crypto.verify_ed25519` over the text below |
+| End date | None | `expires_at` (Unix seconds; `0` = none), covered by the signature |
+| Right to enroll others | None | `enroll`: how many generations may exist below this device (`0` = none) |
+
+Fields of both: `version`, `family_id`, `depth`, `issued_at`, `parent_device_id`, `parent_public_key`, `parent_signature`, `child_device_id`, `child_public_key`. Version 2 adds `expires_at` and `enroll`.
+
+The signer of a version 2 certificate signs this text:
+
+```
+"songbird-lineage-cert-v2" LF family_id LF parent_device_id LF parent_public_key LF
+child_device_id LF child_public_key LF issued_at LF expires_at LF depth LF enroll
+```
+
+Names are 1–64 characters of letters, digits, `.`, `_`, `-`. Keys are base64 of 32 bytes. Numbers are written in decimal.
+
+**Chains.** A certificate signed by a device is shown together with the certificates above it, nearest first, ending with one whose `parent_public_key` is the anchor. A chain holds at most four certificates, the device's own included.
+
+| Rule | |
+|------|---|
+| Top of the chain | `parent_public_key` equals the anchor. A version 2 top has `depth` 1. |
+| Every certificate below the top | Is version 2. Its parent certificate is version 2 with `enroll` ≥ 1. Its `parent_public_key` equals the parent's `child_public_key`. Its `depth` is the parent's plus 1. Its `enroll` is less than the parent's. |
+| Every version 2 certificate | Has not expired, and was not issued more than 300 s in the future. |
+| Every certificate | Names the verifier's family, and its signature holds. |
+
+A version 1 certificate carries no right to enroll, and neither does a device's membership certificate when its right lives in a separate enroller certificate: a child is signed under the enroller certificate, and its chain runs through that one. When the enroller certificate expires, the device stays in the family, and the devices it enrolled are refused until the family signing key certifies them directly.
 
 ### Proof
 
@@ -446,7 +478,8 @@ Certificate fields: `version`, `family_id`, `depth`, `issued_at`, `parent_device
   "ts": 1795750000,
   "nonce": "<16–128 letters or digits, fresh>",
   "signature": "<base64 Ed25519 signature by the device key>",
-  "certificate": { "...": "the device's lineage certificate" }
+  "certificate": { "...": "the device's lineage certificate" },
+  "chain": [ { "...": "the certificates above it, nearest first; left out when the family signing key signed the device's own" } ]
 }
 ```
 
@@ -478,14 +511,17 @@ The device key signs this text:
 
 ### Verification
 
-A verifier that holds the anchor checks, in order: version, kind, `aud` equals its own address (request) or the address it dialled (challenge), the clock window, the nonce, `certificate.family_id` equals its family, `certificate.parent_public_key` equals the anchor, the certificate's signature (`genetic.verify_lineage_certificate`), the proof's signature under `certificate.child_public_key`, and that the nonce was not used before. Any failure refuses the call.
+A verifier that holds the anchor checks, in order: version, kind, `aud` equals its own address (request) or the address it dialled (challenge), the clock window, the nonce, that the certificate with its chain leads to the anchor under the rules above, the proof's signature under `certificate.child_public_key`, and that the nonce was not used before. Any failure refuses the call. Signatures of a chain that held may be remembered for a short time (Songbird: 10 minutes); end dates and rights are checked on every proof.
 
 ### Methods
 
 | Method | Params | Result |
 |--------|--------|--------|
 | `lineage.prove` | `{ "nonce": "<challenger's nonce, 16–128 letters or digits>" }` | `{ "proof": { … "kind": "challenge" … } }` |
-| `lineage.status` | — | `gate` (`enforce` / `observe` / `off`), `can_prove`, `can_verify`, `device_id`, `family_id`, `anchor_fingerprint` |
+| `lineage.status` | — | `gate` (`enforce` / `observe` / `off`), `can_prove`, `can_verify`, `device_id`, `device_public_key`, `family_id`, `anchor_fingerprint`, `depth`, `expires_at`, `enroll`, `enroll_expires_at` |
+| `lineage.enroll` | `{ "child_device_id", "child_public_key", "enroll"?, "expires_at"? }` | `{ "certificate": { … }, "chain": [ … ] }` — the file the new device loads |
+
+`lineage.enroll` is served only to callers on the device itself. A caller from the network is refused with `-32001`, with or without a proof. The new certificate cannot outlive the enroller's, and carries less right to enroll than the enroller's.
 
 ### The door
 
@@ -506,22 +542,25 @@ Callers on loopback and on the primal's own Unix sockets are served as before.
 | Variable | Meaning |
 |----------|---------|
 | `SONGBIRD_LINEAGE_ANCHOR` | The anchor (base64), or a file holding it |
-| `SONGBIRD_LINEAGE_CERT` | File with this device's lineage certificate |
+| `SONGBIRD_LINEAGE_CERT` | File with this device's lineage certificate, or with `{ "certificate", "chain" }` as `lineage.enroll` returns it |
+| `SONGBIRD_LINEAGE_ENROLLER_CERT` | File with this device's enroller certificate (same forms). Without it the device enrolls no one, unless its own certificate carries the right. |
 | `SONGBIRD_LINEAGE_GATE` | `enforce`, `observe` (serve everything, log what would be refused) or `off`. Default: `enforce` when an anchor is set, else `off`. |
 
 ### Limits
 
 - A proof gives authenticity and integrity of a call, not secrecy. On plain HTTP the call itself is readable.
 - Loopback is trusted. A proxy or port forward that hands network traffic to the door from `127.0.0.1` removes the gate.
-- There is no way to withdraw a single device's certificate. Removing a device means a new family signing key and new certificates for the others.
+- Whoever can reach the security provider or the door from the device itself can use the device key. On a device with the right to enroll, that includes making new family members until the right ends. Give that right an end date, and keep it short on devices that run software from others.
+- There is no way to withdraw a single certificate before its end date. A version 1 certificate has none: removing such a device means a new family signing key and new certificates for the others.
 - A gate without an anchor, or on a build older than this section, is served the public methods only by a gate that enforces.
+- A gate on a build from before chains (November 26) refuses version 2 certificates and chained proofs. Version 1 certificates work in both directions between the two builds.
 
-### Implementation Status (November 26, 2026)
+### Implementation Status (November 27, 2026)
 
-| Primal | Proves | Verifies | Door |
-|--------|--------|----------|------|
-| Songbird | ✓ | ✓ | ✓ (`enforce` / `observe` / `off`) |
-| BearDog | Holds the device key; signs and checks certificates | — | — |
+| Primal | Proves | Verifies | Door | Chains |
+|--------|--------|----------|------|--------|
+| Songbird | ✓ | ✓ | ✓ (`enforce` / `observe` / `off`) | ✓ (certificate version 2, `lineage.enroll`) |
+| BearDog | Holds the device key; signs and checks version 1 certificates; signs and checks version 2 through `crypto.sign_ed25519` / `crypto.verify_ed25519` | — | — | — |
 
 ---
 
