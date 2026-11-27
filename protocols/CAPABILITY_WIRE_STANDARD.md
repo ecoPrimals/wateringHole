@@ -360,16 +360,48 @@ message = SHA-256(
 
 The signature is `Ed25519.sign(signing_key, message)` where `message` is the 32-byte SHA-256 digest. Methods MUST be lexicographically sorted before hashing to ensure determinism regardless of registry enumeration order.
 
-### Identity Key Derivation
+### Identity Key Derivation (v2, November 2026)
 
-Each primal instance derives a single Ed25519 keypair from its runtime identity:
+Each primal instance derives a single Ed25519 keypair from its runtime identity **and a secret that only its device holds**:
+
+```
+seed = HMAC-SHA256(
+    key  = device_secret,
+    data = "primal-identity-key-v2" || 0x00 || primal_name || 0x00 || node_id
+)
+signing_key = Ed25519.from_seed(seed)
+```
+
+The same key MUST be used for capability announcements, ionic bond signing, contract signing, and neural registration attestation. This gives each primal instance one verifiable public identity.
+
+**Device secret.** The first of these that is present and at least 32 characters long:
+
+| Order | Source |
+|-------|--------|
+| 1 | `BEARDOG_MASTER_KEY` |
+| 2 | `BEARDOG_FAMILY_SEED` |
+| 3 | `FAMILY_SEED` |
+| 4 | `.family.seed` in the working directory |
+
+With none of them, the primal MUST make a random secret for the life of the process and SHOULD log that its identity will change at the next restart. It MUST NOT fall back to a key that can be computed without a secret.
+
+**Rules.**
+
+- A verifier MUST NOT derive another primal's key. It uses the `public_key` that arrives with a signature, or one registered through `auth.trust_issuer` / `auth.exchange_trust`.
+- The identity is the same across restarts only when the secret, `primal_name` and `node_id` are all the same. A primal started without `NODE_ID` gets a random node ID per process, and with it a new identity per process.
+- A family seed shared by several devices lets each of them compute the others' identity keys. Each device SHOULD have its own `BEARDOG_MASTER_KEY` (or its own derived seed).
+- Moving from v1 to v2 changes the primal's public key and `did:key` once. Tokens issued under the v1 key stop verifying, and a gate that registered the v1 key must be given the new one.
+
+#### Ancestor recipe (v1, April 2026 — retired)
+
+Kept as the record of where the key came from. Do not build new primals on it.
 
 ```
 seed = SHA-256("primal-identity-key:" || primal_name || ":" || node_id)
 signing_key = Ed25519.from_seed(seed)
 ```
 
-The same key MUST be used for capability announcements, ionic bond signing, contract signing, and neural registration attestation. This gives each primal instance one verifiable public identity.
+It gave one key per `(primal_name, node_id)`, which is what made the unified identity possible. It was retired because neither input is a secret: whoever knows the name and the node ID of an instance can compute its signing key. A primal still running v1 should be upgraded, and until then its `NODE_ID` should not be a well-known name.
 
 ### Neural API Registration Attestation
 
@@ -384,6 +416,112 @@ Verifiers reconstruct the canonical message from the response's `primal`, `versi
 | Primal | `signed_announcement` in `capabilities.list` | `signed_announcement` in `discover_capabilities` | Neural Registration Attestation |
 |--------|----------------------------------------------|--------------------------------------------------|-------------------------------|
 | BearDog | ✓ (schema_version 2, unified key) | ✓ | ✓ |
+
+Identity key derivation v2: BearDog, November 26, 2026.
+
+---
+
+## Lineage Proof (LP-01, November 2026)
+
+A family name in a discovery tag or a capability response is a claim: anyone on the network can announce it. A lineage proof turns the claim into something a peer can check without holding any secret. Songbird uses it to decide what a caller from the network may do, and whether a discovered peer that announces our family is given family trust.
+
+### Parts
+
+| Part | Held by | Secret? |
+|------|---------|---------|
+| **Family signing key** | The family's root, used only at enrolment | Yes |
+| **Anchor** — the public half of the family signing key | Every member | No |
+| **Device key** — Ed25519, `key_id = "lineage"`, `purpose = "family-proof"`, kept inside the device's security provider | One device | Yes (never leaves the provider) |
+| **Lineage certificate** — the family signing key's signature over the device's public key (`genetic.sign_lineage_certificate`) | The device; shown to anyone | No |
+
+Certificate fields: `version`, `family_id`, `depth`, `issued_at`, `parent_device_id`, `parent_public_key`, `parent_signature`, `child_device_id`, `child_public_key`. The anchor equals `parent_public_key`.
+
+### Proof
+
+```json
+{
+  "v": 1,
+  "kind": "request",
+  "aud": "192.0.2.10:7700",
+  "ts": 1795750000,
+  "nonce": "<16–128 letters or digits, fresh>",
+  "signature": "<base64 Ed25519 signature by the device key>",
+  "certificate": { "...": "the device's lineage certificate" }
+}
+```
+
+The device key signs this text:
+
+```
+"songbird-lineage-proof-v1" LF kind LF aud LF ts LF nonce LF binding
+```
+
+| Field | Meaning |
+|-------|---------|
+| `kind` | `request` (rides with a call) or `challenge` (answers `lineage.prove`) |
+| `aud` | `ip:port` the verifier listens on — as dialled by the sender of a request, as accepted by the answerer of a challenge. A proof relayed through another host names the wrong address. |
+| `ts` | Unix seconds. Verifiers accept ±300 s. |
+| `nonce` | Fresh per proof. A verifier accepts each `(device key, nonce)` once. |
+| `binding` | What the proof is for (below). Not sent; both ends compute it. |
+
+**Binding.**
+
+| Use | `binding` |
+|-----|-----------|
+| JSON-RPC call | `hex(SHA-256(method LF canonical_json(params without the proof)))` |
+| HTTP request | `hex(SHA-256(METHOD LF path LF hex(SHA-256(body))))` |
+| Challenge | The challenger's nonce |
+
+`canonical_json` writes object keys in sorted order at every depth, with no spaces.
+
+**Where the proof rides.** In JSON-RPC, as `_lineage_proof` inside named `params`. On REST paths, as the header `x-lineage-proof` holding base64 of the proof JSON.
+
+### Verification
+
+A verifier that holds the anchor checks, in order: version, kind, `aud` equals its own address (request) or the address it dialled (challenge), the clock window, the nonce, `certificate.family_id` equals its family, `certificate.parent_public_key` equals the anchor, the certificate's signature (`genetic.verify_lineage_certificate`), the proof's signature under `certificate.child_public_key`, and that the nonce was not used before. Any failure refuses the call.
+
+### Methods
+
+| Method | Params | Result |
+|--------|--------|--------|
+| `lineage.prove` | `{ "nonce": "<challenger's nonce, 16–128 letters or digits>" }` | `{ "proof": { … "kind": "challenge" … } }` |
+| `lineage.status` | — | `gate` (`enforce` / `observe` / `off`), `can_prove`, `can_verify`, `device_id`, `family_id`, `anchor_fingerprint` |
+
+### The door
+
+With an anchor configured, a primal serves callers from the network these methods without a proof: `health`, `health.*`, `ping`, `capabilities`, `system.capabilities`, `capabilities.list`, `capability.list`, `identity.get`, `lifecycle.status`, `auth.check`, `auth.mode`, `auth.peer_info`, `lineage.prove`, `lineage.status`, and `GET /health`. Every other method or path needs a request proof.
+
+| Refusal | Form |
+|---------|------|
+| JSON-RPC | error code `-32001`, message `permission denied: …` |
+| `POST /jsonrpc` | HTTP 403 with the same JSON-RPC error |
+| REST path | HTTP 401 |
+
+Callers on loopback and on the primal's own Unix sockets are served as before.
+
+**Discovery.** A discovered peer that announces our family is challenged with `lineage.prove`. Without a valid proof its family tags are dropped before the trust decision, so it is treated as a stranger.
+
+### Configuration (Songbird)
+
+| Variable | Meaning |
+|----------|---------|
+| `SONGBIRD_LINEAGE_ANCHOR` | The anchor (base64), or a file holding it |
+| `SONGBIRD_LINEAGE_CERT` | File with this device's lineage certificate |
+| `SONGBIRD_LINEAGE_GATE` | `enforce`, `observe` (serve everything, log what would be refused) or `off`. Default: `enforce` when an anchor is set, else `off`. |
+
+### Limits
+
+- A proof gives authenticity and integrity of a call, not secrecy. On plain HTTP the call itself is readable.
+- Loopback is trusted. A proxy or port forward that hands network traffic to the door from `127.0.0.1` removes the gate.
+- There is no way to withdraw a single device's certificate. Removing a device means a new family signing key and new certificates for the others.
+- A gate without an anchor, or on a build older than this section, is served the public methods only by a gate that enforces.
+
+### Implementation Status (November 26, 2026)
+
+| Primal | Proves | Verifies | Door |
+|--------|--------|----------|------|
+| Songbird | ✓ | ✓ | ✓ (`enforce` / `observe` / `off`) |
+| BearDog | Holds the device key; signs and checks certificates | — | — |
 
 ---
 
