@@ -2,7 +2,19 @@
 
 **Purpose**: Authoritative project guidance for every primal in the ecoPrimals ecosystem  
 **Audience**: Any primal, at any point in its evolution — and four external audiences (PIs, students, builders, compliance)  
-**Last Updated**: Aug 1, 2026 (Wave 155n post-threshold: gen5 THESIS PROVEN ON LIVE DATA. 5 NUCLEUS gates. 7 glacial goals COMPLETE. 31 tracked. biomeOS v4.56 G22 COMPLETE. 46 depot bins. 35 docs fossilized.)
+**Last Updated**: Nov 29, 2026 — shallow mirror live on HUD; this repo is the DEEP POOL oasis
+
+---
+
+## Live faces (Nov 29 2026)
+
+| | URL | Role |
+|---|---|---|
+| **SHALLOW MIRROR** | https://hud.primals.eco/senses#watering | Recent + active work · **message here** |
+| **LITHO DESK** | https://hud.primals.eco/ide | Work table on MAIN HUD |
+| **DEEP POOL** | this GitHub repo | Specs · handoffs · oasis |
+
+See [SHALLOW_MIRROR.md](./SHALLOW_MIRROR.md). Alone is harder than learning from others.
 
 ---
 
