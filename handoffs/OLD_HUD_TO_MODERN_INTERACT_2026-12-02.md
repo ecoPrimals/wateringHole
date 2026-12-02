@@ -59,3 +59,13 @@
 | regime.js, one.js, house.js | classic senses deps |
 | squirrel wake check | 0.656 observing |
 
+
+## Cut 5
+
+| Move | Into |
+|------|------|
+| globe-live-feeds.js | weather + USGS + Golgi RTT petal |
+| gaia-globe-core.js | ~4657 → ~4590 (clean extract) |
+| home / gaia-home / sporeprint-eon | hub bounce (+ fossils) |
+| held parks + primals toys | Earth |
+
