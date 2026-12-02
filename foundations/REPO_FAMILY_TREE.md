@@ -17,7 +17,7 @@ FORGE/
   ecoPrimal/             the personal shelf, including the reduced ludoSpring catalog
 ```
 
-On this machine the root is `C:\Users\mokke\Development\FORGE`. Another machine uses the same shape: one folder named for the GitHub org, and the repo inside it.
+On this machine the root is `C:\Development\FORGE`. Another machine uses the same shape: one folder named for the GitHub org, and the repo inside it. The Desktop is not this tree.
 
 ```
 git clone git@github.com:ecoPrimals/wateringHole.git FORGE/ecoPrimals/wateringHole
