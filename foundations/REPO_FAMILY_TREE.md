@@ -69,7 +69,7 @@ syntheticChemistry/ludoSpring
         └── sporeGarden/kenshi.reborn
 ```
 
-`syntheticChemistry/ludoSpring` is the parent. The local Kenshi history is 96 commits and opens at the ludoSpring inception. `sporeGarden/kenshi.reborn` is the child name on GitHub. That GitHub repo is public and still empty. The 96 commits have not been published. Clone the parent for the science. Do not treat the empty child as the desk.
+`syntheticChemistry/ludoSpring` is the parent. The Kenshi child is `sporeGarden/kenshi.reborn` (GitHub also accepts `protoKarya/kenshi.reborn` → redirects here). History: **96 commits published** 2 December 2026, opening at the ludoSpring inception (`wave 235`). Parent still holds the science catalog (`play/`, `blender/`). Child is the living Kenshi desk lineage.
 
 sporeGarden is where a product grows. protoKarya is where a product has settled into later evolution and deployment. A spring stays in syntheticChemistry. A primal stays in ecoPrimals.
 
@@ -179,7 +179,7 @@ One repo per spring.
 |-----|-------|-------|
 | `defendDetroit` | `publicRecord`, `tuebor`, `detroit` | `tuebor` holds the old `tuebor-local` scan scripts in `archive/` |
 | `amicusContra` | `mi7-brief`, `bluegate-tenancy`, `guerillaGorilla`, `lansingPride` | `lansing` is inside `lansingPride/lansing`. `clutch` is inside `guerillaGorilla/clutch`. Both old repos are archived. So are `tuebor-local`, `defendDetroit`, `talos`, `scyBorg`, `poison-pill`, and `briefs` |
-| `sporeGarden` | `footPrint`, `tideGlass`, `kenshi.reborn` | Growth bench. `footPrint` is the live GIS and still research. `tideGlass` is the drug-repurposing package. `kenshi.reborn` is the empty child of `ludoSpring` |
+| `sporeGarden` | `footPrint`, `tideGlass`, `kenshi.reborn` | Growth bench. `footPrint` is the live GIS and still research. `tideGlass` is the drug-repurposing package. `kenshi.reborn` is the published child of `ludoSpring` (96 commits) |
 | `ecoPrimal` | nothing for setup | `ludoSpring` is archived. `TormentNexus` and `brainchip_devhub` are forks. `ecoPrimal` is the profile README |
 
 ---
@@ -190,7 +190,7 @@ One repo per spring.
 2. Make `FORGE/` and one directory per org.
 3. Clone the living repos into `FORGE/<org>/<repo>`.
 4. Read an ingested body from the parent. The extra protoKarya repo is archived.
-5. For the Kenshi line, clone `syntheticChemistry/ludoSpring`. The catalog is `play/`. The child repo is `sporeGarden/kenshi.reborn`, and the history is not on GitHub yet.
+5. For the Kenshi line: parent science = `syntheticChemistry/ludoSpring` (`play/`). Child desk = `sporeGarden/kenshi.reborn` (96 commits live; `protoKarya/kenshi.reborn` redirects there).
 6. Do not clone an archived fossil. `ecoPrimal/ludoSpring` is one of them.
 7. `protoKarya/seaFloor` is the one held repo that is still open, because it is the only copy of that map.
 

@@ -43,7 +43,9 @@ Homes to verify after your change:
 - https://nestgate.io/                              (must land on nestgate Pages, not corona paint)
 - https://nestgate.io/forge                         (must land on FORGE taxonomy)
 
-Do not force-push. Do not delete archived fossils. Do not publish unpublished Kenshi 96-commit history.
+Do not force-push. Do not delete archived fossils.
+Kenshi child published: sporeGarden/kenshi.reborn (96 commits; parent syntheticChemistry/ludoSpring).
+protoKarya/kenshi.reborn redirects to that home.
 ```
 
 ---
