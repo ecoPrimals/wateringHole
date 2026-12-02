@@ -500,7 +500,7 @@ supports those claims.
 
 | Site | Purpose |
 |------|---------|
-| [sporeprint.primals.eco](https://sporeprint.primals.eco) | ecoPrimals ecosystem documentation (400+ pages) |
+| [protokarya.github.io/sporePrint](https://protokarya.github.io/sporePrint/) | sporePrint home (origin `protoKarya/sporePrint`). Brand hostname is a visit until DNS matches. |
 | [detroit.primals.eco](https://detroit.primals.eco) | Public evidence library — Detroit charter school racketeering investigation (181 pages) |
 | [gorilla.primals.eco](https://gorilla.primals.eco) | guerillaGorilla accountability infrastructure methodology |
 | [footprint.primals.eco](https://footprint.primals.eco) | Sovereign GIS platform |

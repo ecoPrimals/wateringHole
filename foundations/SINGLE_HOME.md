@@ -19,6 +19,8 @@ Leaving the house to visit somewhere else is not dual home. Dual home is claimin
 | nestgate.io | `ecoPrimals/nestgate.io` (Nov 2026) | `https://ecoprimals.github.io/nestgate.io/` | `nestgate.io` painted corona |
 | Detroit record | `defendDetroit/publicRecord` (Sep 2026) | `https://detroit.primals.eco` / publicRecord | `defendDetroit/detroit` was a second face; now a pointer |
 
+**Gate learned (this desk):** `protoKarya/Gaia/runtime/dromedary.toml` redirects brand hostnames to those faces. Willis / CF must deploy that (or equivalent) so visits stop lying. See `handoffs/SINGLE_HOME_REDOX_HANDOFF_2026-12-02.md`.
+
 Willis remains another agent's forge mirror, not a second content origin for these sites.
 
 ## Not dual home

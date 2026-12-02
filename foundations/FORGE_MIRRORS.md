@@ -44,4 +44,4 @@ Willis belongs to another agent. This desk mirrors local ↔ GitHub. Do not pret
 
 One home: **https://ecoprimals.github.io/nestgate.io/** (FORGE taxonomy at `/forge/`).
 
-The hostname `nestgate.io` is a visit that paints the corona. It is not a second origin. See [SINGLE_HOME.md](SINGLE_HOME.md).
+The hostname `nestgate.io` is a visit: gate redirect to Pages home (`ecoprimals.github.io/nestgate.io`). Not a second origin. See [SINGLE_HOME.md](SINGLE_HOME.md) and `protoKarya/Gaia/runtime/dromedary.toml`.
