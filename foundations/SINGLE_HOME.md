@@ -23,6 +23,8 @@ Leaving the house to visit somewhere else is not dual home. Dual home is claimin
 
 **Faces orthogonal:** one job per mouth — [FACE_ORTHOGONAL.md](FACE_ORTHOGONAL.md). sporePrint = science, kevin = ME, HUD = Earth, nestgate = tube.
 
+**Anchor triad:** [ANCHOR_TRIAD.md](ANCHOR_TRIAD.md) — **D** (ecoPrimals · protoKarya · wateringHole) is deepest default for the shared push/record; **ABC** (mouths · deploy · particle) anchors IN to D and OUT to free-float HUD.
+
 Willis remains another agent's forge mirror, not a second content origin for these sites.
 
 ## Not dual home

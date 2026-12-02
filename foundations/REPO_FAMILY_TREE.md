@@ -2,7 +2,7 @@
 
 **Purpose:** The org and repo placement another team clones in order to work beside this one.
 **Date:** 2 December 2026
-**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model and the file-type law. Living files are Rust, rustScript, and Markdown. This file is where the layers sit as git repos. The three mirrors are [FORGE_MIRRORS.md](FORGE_MIRRORS.md). The nestgate face home is [https://ecoprimals.github.io/nestgate.io/forge/](https://ecoprimals.github.io/nestgate.io/forge/). The sporePrint home is [https://protokarya.github.io/sporePrint/](https://protokarya.github.io/sporePrint/). Brand hostnames that paint Gaia are visits, not second origins. Law: [SINGLE_HOME.md](SINGLE_HOME.md).
+**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model and the file-type law. Living files are Rust, rustScript, and Markdown. This file is where the layers sit as git repos. The three mirrors are [FORGE_MIRRORS.md](FORGE_MIRRORS.md). The nestgate face home is [https://ecoprimals.github.io/nestgate.io/forge/](https://ecoprimals.github.io/nestgate.io/forge/). The sporePrint home is [https://protokarya.github.io/sporePrint/](https://protokarya.github.io/sporePrint/). Brand hostnames that paint Gaia are visits, not second origins. Law: [SINGLE_HOME.md](SINGLE_HOME.md). Anchor: [ANCHOR_TRIAD.md](ANCHOR_TRIAD.md) — D = this tree’s orgs + desk (default push/record); ABC in; HUD out.
 
 Pull this repo first. The tree below is the setup.
 
@@ -180,7 +180,7 @@ One repo per spring.
 | `defendDetroit` | `publicRecord`, `tuebor`, `detroit` | `tuebor` holds the old `tuebor-local` scan scripts in `archive/` |
 | `amicusContra` | `mi7-brief`, `bluegate-tenancy`, `guerillaGorilla`, `lansingPride` | `lansing` is inside `lansingPride/lansing`. `clutch` is inside `guerillaGorilla/clutch`. Both old repos are archived. So are `tuebor-local`, `defendDetroit`, `talos`, `scyBorg`, `poison-pill`, and `briefs` |
 | `sporeGarden` | `footPrint`, `tideGlass`, `kenshi.reborn` | Growth bench. `footPrint` is the live GIS and still research. `tideGlass` is the drug-repurposing package. `kenshi.reborn` is the published child of `ludoSpring` (engine desk; parent stays science-only) |
-| `ecoPrimal` | nothing for setup | `ludoSpring` is archived. `TormentNexus` and `brainchip_devhub` are forks. `ecoPrimal` is the profile README |
+| `ecoPrimal` | nothing for setup | Profile README only. `ludoSpring` archived. `TormentNexus` and `brainchip_devhub` forks removed 2 Dec 2026 |
 
 ---
 

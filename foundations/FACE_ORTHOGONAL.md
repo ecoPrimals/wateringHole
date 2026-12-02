@@ -2,7 +2,8 @@
 
 **Date:** 2 December 2026  
 **Sibling:** [SINGLE_HOME.md](SINGLE_HOME.md) — one origin per site. This file is one **job** per face.  
-**Mesh:** [DROMEDARY_MESH.md](DROMEDARY_MESH.md) — layer dromedaries co-mingle; mouths interact by route, not by nesting.
+**Mesh:** [DROMEDARY_MESH.md](DROMEDARY_MESH.md) — layer dromedaries co-mingle; mouths interact by route, not by nesting.  
+**Anchor:** [ANCHOR_TRIAD.md](ANCHOR_TRIAD.md) — D default (orgs + desk); ABC in; HUD out (Fool / free-float).
 
 The Gaia team stacked mouths on one canvas. Superimposed. Busy. Full. That ends here.
 
