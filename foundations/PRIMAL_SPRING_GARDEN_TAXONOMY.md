@@ -23,10 +23,10 @@ gen4: Gardens        — user-facing products (making it USEFUL)
 
 | Layer | Directory / Repo | Role | Examples |
 |-------|-----------------|------|----------|
-| **Primal** (gen2) | `primals/` | Self-contained Rust binary providing domain primitives via IPC | BearDog, Songbird, barraCuda, biomeOS |
-| **Spring** (gen3) | `springs/` | Validation environment: composes primals, validates science, surfaces gaps | ludoSpring, hotSpring, wetSpring, primalSpring |
-| **Garden** (gen4) | `gardens/` | User-facing product: composes primals into tools people use | esotericWebb, blueFish, helixVision, initioChem |
-| **fossilRecord** | `ecoPrimals/fossilRecord` | Canonical archive: superseded handoffs, closed audits, evolution history | 3,831+ documents from 10 sources |
+| **Primal** (gen2) | `ecoPrimals/<repo>` | Self-contained Rust binary providing domain primitives via IPC | BearDog, Songbird, barraCuda, biomeOS |
+| **Spring** (gen3) | `syntheticChemistry/<repo>` | Validation environment: composes primals, validates science, surfaces gaps | ludoSpring, hotSpring, wetSpring, primalSpring |
+| **Garden** (gen4) | the org that holds the product | User-facing product: composes primals into tools people use | esotericWebb is in ludoSpring, blueFish and helixVision in wetSpring, initioChem in hotSpring. `sporeGarden` is the growth bench |
+| **fossilRecord** | `ecoPrimals/wateringHole/fossilRecord` | Canonical archive: superseded handoffs, closed audits, evolution history | 3,831+ documents from 10 sources |
 
 ---
 

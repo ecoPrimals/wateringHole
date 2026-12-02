@@ -369,7 +369,7 @@ targets = ["x86_64-unknown-linux-musl", "x86_64-unknown-linux-gnu", "x86_64-pc-w
 
 [repos.nestGate]
 org = "ecoPrimals"
-local_path = "primals/nestGate"
+local_path = "ecoPrimals/nestGate"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
@@ -383,7 +383,7 @@ forgejo_repo = "ecoPrimals/nestGate"
 
 [repos.bearDog]
 org = "ecoPrimals"
-local_path = "primals/bearDog"
+local_path = "ecoPrimals/bearDog"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "primal"
@@ -393,7 +393,7 @@ forgejo_repo = "ecoPrimals/bearDog"
 
 [repos.songBird]
 org = "ecoPrimals"
-local_path = "primals/songBird"
+local_path = "ecoPrimals/songBird"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "primal"
@@ -403,7 +403,7 @@ forgejo_repo = "ecoPrimals/songBird"
 
 [repos.toadStool]
 org = "ecoPrimals"
-local_path = "primals/toadStool"
+local_path = "ecoPrimals/toadStool"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "primal"
@@ -413,7 +413,7 @@ forgejo_repo = "ecoPrimals/toadStool"
 
 [repos.barraCuda]
 org = "ecoPrimals"
-local_path = "primals/barraCuda"
+local_path = "ecoPrimals/barraCuda"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
@@ -423,7 +423,7 @@ forgejo_repo = "ecoPrimals/barraCuda"
 
 [repos.coralReef]
 org = "ecoPrimals"
-local_path = "primals/coralReef"
+local_path = "ecoPrimals/coralReef"
 membrane = "bidirectional"
 sync_priority = "standard"
 category = "primal"
@@ -433,7 +433,7 @@ forgejo_repo = "ecoPrimals/coralReef"
 
 [repos.rhizoCrypt]
 org = "ecoPrimals"
-local_path = "primals/rhizoCrypt"
+local_path = "ecoPrimals/rhizoCrypt"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
@@ -443,7 +443,7 @@ forgejo_repo = "ecoPrimals/rhizoCrypt"
 
 [repos.loamSpine]
 org = "ecoPrimals"
-local_path = "primals/loamSpine"
+local_path = "ecoPrimals/loamSpine"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
@@ -453,7 +453,7 @@ forgejo_repo = "ecoPrimals/loamSpine"
 
 [repos.sweetGrass]
 org = "ecoPrimals"
-local_path = "primals/sweetGrass"
+local_path = "ecoPrimals/sweetGrass"
 membrane = "bidirectional"
 sync_priority = "standard"
 category = "primal"
@@ -463,7 +463,7 @@ forgejo_repo = "ecoPrimals/sweetGrass"
 
 [repos.biomeOS]
 org = "ecoPrimals"
-local_path = "primals/biomeOS"
+local_path = "ecoPrimals/biomeOS"
 membrane = "bidirectional"
 sync_priority = "high"
 category = "primal"
@@ -473,7 +473,7 @@ forgejo_repo = "ecoPrimals/biomeOS"
 
 [repos.squirrel]
 org = "ecoPrimals"
-local_path = "primals/squirrel"
+local_path = "ecoPrimals/squirrel"
 membrane = "bidirectional"
 sync_priority = "high"
 category = "primal"
@@ -483,7 +483,7 @@ forgejo_repo = "ecoPrimals/squirrel"
 
 [repos.petalTongue]
 org = "ecoPrimals"
-local_path = "primals/petalTongue"
+local_path = "ecoPrimals/petalTongue"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
@@ -493,7 +493,7 @@ forgejo_repo = "ecoPrimals/petalTongue"
 
 [repos.skunkBat]
 org = "ecoPrimals"
-local_path = "primals/skunkBat"
+local_path = "ecoPrimals/skunkBat"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
@@ -503,7 +503,7 @@ forgejo_repo = "ecoPrimals/skunkBat"
 
 [repos.swarmVine]
 org = "ecoPrimals"
-local_path = "primals/swarmVine"
+local_path = "ecoPrimals/swarmVine"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
@@ -512,14 +512,14 @@ github_repo = "ecoPrimals/swarmVine"
 forgejo_repo = "ecoPrimals/swarmVine"
 
 [repos.sourDough]
-org = "ecoPrimals"
-local_path = "primals/sourDough"
+org = "protoKarya"
+local_path = "protoKarya/sourDough"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "primal"
 description = "Starter culture/bootstrap"
-github_repo = "ecoPrimals/sourDough"
-forgejo_repo = "ecoPrimals/sourDough"
+github_repo = "protoKarya/sourDough"
+forgejo_repo = "protoKarya/sourDough"
 
 # ═══════════════════════════════════════════════════════════════════
 # Springs (syntheticChemistry org)
@@ -527,7 +527,7 @@ forgejo_repo = "ecoPrimals/sourDough"
 
 [repos.primalSpring]
 org = "syntheticChemistry"
-local_path = "springs/primalSpring"
+local_path = "syntheticChemistry/primalSpring"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "spring"
@@ -537,7 +537,7 @@ forgejo_repo = "syntheticChemistry/primalSpring"
 
 [repos.wetSpring]
 org = "syntheticChemistry"
-local_path = "springs/wetSpring"
+local_path = "syntheticChemistry/wetSpring"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "spring"
@@ -547,7 +547,7 @@ forgejo_repo = "syntheticChemistry/wetSpring"
 
 [repos.neuralSpring]
 org = "syntheticChemistry"
-local_path = "springs/neuralSpring"
+local_path = "syntheticChemistry/neuralSpring"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "spring"
@@ -557,7 +557,7 @@ forgejo_repo = "syntheticChemistry/neuralSpring"
 
 [repos.hotSpring]
 org = "syntheticChemistry"
-local_path = "springs/hotSpring"
+local_path = "syntheticChemistry/hotSpring"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "spring"
@@ -567,7 +567,7 @@ forgejo_repo = "syntheticChemistry/hotSpring"
 
 [repos.airSpring]
 org = "syntheticChemistry"
-local_path = "springs/airSpring"
+local_path = "syntheticChemistry/airSpring"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "spring"
@@ -577,7 +577,7 @@ forgejo_repo = "syntheticChemistry/airSpring"
 
 [repos.groundSpring]
 org = "syntheticChemistry"
-local_path = "springs/groundSpring"
+local_path = "syntheticChemistry/groundSpring"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "spring"
@@ -587,7 +587,7 @@ forgejo_repo = "syntheticChemistry/groundSpring"
 
 [repos.healthSpring]
 org = "syntheticChemistry"
-local_path = "springs/healthSpring"
+local_path = "syntheticChemistry/healthSpring"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "spring"
@@ -597,7 +597,7 @@ forgejo_repo = "syntheticChemistry/healthSpring"
 
 [repos.ludoSpring]
 org = "syntheticChemistry"
-local_path = "springs/ludoSpring"
+local_path = "syntheticChemistry/ludoSpring"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "spring"
@@ -606,89 +606,89 @@ github_repo = "syntheticChemistry/ludoSpring"
 forgejo_repo = "syntheticChemistry/ludoSpring"
 
 # ═══════════════════════════════════════════════════════════════════
-# Gardens (sporeGarden org)
+# Former gardens. Each body is in the org that holds it now.
 # ═══════════════════════════════════════════════════════════════════
 
 [repos.cellMembrane]
-org = "sporeGarden"
-local_path = "gardens/cellMembrane"
+org = "protoKarya"
+local_path = "protoKarya/cellMembrane"
 membrane = "inner-only"
 sync_source = "forgejo"
 sync_priority = "high"
 category = "garden"
 description = "VPS deployment, sovereignty boundary"
-github_repo = "sporeGarden/cellMembrane"
-forgejo_repo = "sporeGarden/cellMembrane"
+github_repo = "protoKarya/cellMembrane"
+forgejo_repo = "protoKarya/cellMembrane"
 
 [repos.lithoSpore]
-org = "sporeGarden"
-local_path = "gardens/lithoSpore"
+org = "ecoPrimals"
+local_path = "ecoPrimals/loamSpine/ingested/lithoSpore"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "garden"
 description = "Verification chassis, USB-deployable validation"
-github_repo = "sporeGarden/lithoSpore"
-forgejo_repo = "sporeGarden/lithoSpore"
+github_repo = "ecoPrimals/loamSpine"
+forgejo_repo = "ecoPrimals/loamSpine"
 
 [repos.projectNUCLEUS]
-org = "sporeGarden"
-local_path = "gardens/projectNUCLEUS"
+org = "protoKarya"
+local_path = "protoKarya/cellMembrane/ingested/projectNUCLEUS"
 membrane = "trailing-mirror"
 sync_priority = "high"
 category = "garden"
 description = "Sovereignty layer, deployment infrastructure"
-github_repo = "sporeGarden/projectNUCLEUS"
-forgejo_repo = "sporeGarden/projectNUCLEUS"
+github_repo = "protoKarya/cellMembrane"
+forgejo_repo = "protoKarya/cellMembrane"
 
 [repos.projectFOUNDATION]
-org = "sporeGarden"
-local_path = "gardens/projectFOUNDATION"
+org = "ecoPrimals"
+local_path = "ecoPrimals/whitePaper/ingested/projectFOUNDATION"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "garden"
 description = "Knowledge layer, thread lineage, validation evidence"
-github_repo = "sporeGarden/projectFOUNDATION"
-forgejo_repo = "sporeGarden/projectFOUNDATION"
+github_repo = "ecoPrimals/whitePaper"
+forgejo_repo = "ecoPrimals/whitePaper"
 
 [repos.esotericWebb]
-org = "sporeGarden"
-local_path = "gardens/esotericWebb"
+org = "syntheticChemistry"
+local_path = "syntheticChemistry/ludoSpring/ingested/esotericWebb"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "garden"
 description = "UI/agentic interaction layer"
-github_repo = "sporeGarden/esotericWebb"
-forgejo_repo = "sporeGarden/esotericWebb"
+github_repo = "syntheticChemistry/ludoSpring"
+forgejo_repo = "syntheticChemistry/ludoSpring"
 
 [repos.blueFish]
-org = "sporeGarden"
-local_path = "gardens/blueFish"
+org = "syntheticChemistry"
+local_path = "syntheticChemistry/wetSpring/ingested/blueFish"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "garden"
 description = "BlueFish analytical chemistry ETL product"
-github_repo = "sporeGarden/blueFish"
-forgejo_repo = "sporeGarden/blueFish"
+github_repo = "syntheticChemistry/wetSpring"
+forgejo_repo = "syntheticChemistry/wetSpring"
 
 [repos.helixVision]
-org = "sporeGarden"
-local_path = "gardens/helixVision"
+org = "syntheticChemistry"
+local_path = "syntheticChemistry/wetSpring/ingested/helixVision"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "garden"
 description = "Sovereign genomics discovery pipeline — 16S/WGS from MinION to taxonomy"
-github_repo = "sporeGarden/helixVision"
-forgejo_repo = "sporeGarden/helixVision"
+github_repo = "syntheticChemistry/wetSpring"
+forgejo_repo = "syntheticChemistry/wetSpring"
 
 [repos.initioChem]
-org = "sporeGarden"
-local_path = "gardens/initioChem"
+org = "syntheticChemistry"
+local_path = "syntheticChemistry/hotSpring/ingested/initioChem"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "garden"
 description = "Computational chemistry product — hotSpring science consumer"
-github_repo = "sporeGarden/initioChem"
-forgejo_repo = "sporeGarden/initioChem"
+github_repo = "syntheticChemistry/hotSpring"
+forgejo_repo = "syntheticChemistry/hotSpring"
 
 # ═══════════════════════════════════════════════════════════════════
 # Infrastructure (mixed orgs)
@@ -696,7 +696,7 @@ forgejo_repo = "sporeGarden/initioChem"
 
 [repos.wateringHole]
 org = "ecoPrimals"
-local_path = "infra/wateringHole"
+local_path = "ecoPrimals/wateringHole"
 membrane = "bidirectional"
 sync_priority = "high"
 category = "infra"
@@ -720,7 +720,7 @@ divergence_policy = "merge-ff"  # CI harvest commits are always linear extension
 
 [repos.whitePaper]
 org = "ecoPrimals"
-local_path = "infra/whitePaper"
+local_path = "ecoPrimals/whitePaper"
 membrane = "trailing-mirror"
 sync_source = "forgejo"
 sync_priority = "standard"
@@ -731,19 +731,19 @@ forgejo_repo = "ecoPrimals/whitePaper"
 divergence_policy = "impulse-only"  # multi-writer; human review preferred
 
 [repos.sporePrint]
-org = "ecoPrimals"
-local_path = "infra/sporePrint"
+org = "protoKarya"
+local_path = "protoKarya/sporePrint"
 membrane = "outer-only"
 sync_priority = "low"
 category = "infra"
 description = "GitHub Pages deployment — generated site"
-github_repo = "ecoPrimals/sporePrint"
-forgejo_repo = "ecoPrimals/sporePrint"
+github_repo = "protoKarya/sporePrint"
+forgejo_repo = "protoKarya/sporePrint"
 divergence_policy = "impulse-only"  # multi-writer; human review preferred
 
 [repos.detroit]
-org = "publicRecord"
-local_path = "infra/detroit"
+org = "defendDetroit"
+local_path = "defendDetroit/detroit"
 membrane = "outer-only"
 sync_source = "forgejo"
 sync_priority = "standard"
@@ -755,7 +755,7 @@ divergence_policy = "impulse-only"
 
 [repos.benchScale]
 org = "syntheticChemistry"
-local_path = "infra/benchScale"
+local_path = "syntheticChemistry/benchScale"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "infra"
@@ -765,7 +765,7 @@ forgejo_repo = "syntheticChemistry/benchScale"
 
 [repos.agentReagents]
 org = "syntheticChemistry"
-local_path = "infra/agentReagents"
+local_path = "syntheticChemistry/agentReagents"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "infra"
@@ -774,19 +774,19 @@ github_repo = "syntheticChemistry/agentReagents"
 forgejo_repo = "syntheticChemistry/agentReagents"
 
 [repos.rustChip]
-org = "syntheticChemistry"
-local_path = "springs/rustChip"
+org = "protoKarya"
+local_path = "protoKarya/rustChip"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "spring"
 description = "Standalone Akida NPU driver stack — science outreach extraction from toadStool"
-github_repo = "syntheticChemistry/rustChip"
-forgejo_repo = "syntheticChemistry/rustChip"
+github_repo = "protoKarya/rustChip"
+forgejo_repo = "protoKarya/rustChip"
 exclude_remotes = ["upstream"]  # stale Brainchip fork — unrelated history
 
 [repos.bingoCube]
 org = "ecoPrimals"
-local_path = "primals/bingoCube"
+local_path = "ecoPrimals/bingoCube"
 membrane = "trailing-mirror"
 sync_priority = "low"
 category = "primal"
@@ -796,7 +796,7 @@ forgejo_repo = "ecoPrimals/bingoCube"
 
 [repos.fossilRecord]
 org = "ecoPrimals"
-local_path = "infra/fossilRecord"
+local_path = "ecoPrimals/wateringHole/fossilRecord"
 membrane = "outer-only"
 sync_priority = "low"
 category = "infra"
@@ -808,19 +808,17 @@ forgejo_repo = "ecoPrimals/fossilRecord"
 # Protists — Proto-Projects Evolving Toward Primal Status
 # ═══════════════════════════════════════════════════════════════════
 #
-# protoKarya org repos. Proto-compositions — products that will be SERVED BY
-# primals, not become primals. Protists live in protists/ and are tracked
-# here for topology awareness.
+# sporeGarden is the growth bench. footPrint and tideGlass live there.
 
 [repos.footPrint]
-org = "protoKarya"
-local_path = "protists/footPrint"
+org = "sporeGarden"
+local_path = "sporeGarden/footPrint"
 membrane = "trailing-mirror"
 sync_source = "github"
 sync_priority = "standard"
 category = "protist"
 description = "GIS home improvement planner — primal composition target. Browser frontend (Leaflet/Turf.js) served by petalTongue, persistence by nestGate, proxy by songBird. RustScript validates pure Rust decision (gen3 §5.5)."
-github_repo = "protoKarya/footPrint"
+github_repo = "sporeGarden/footPrint"
 gate_owner = "flockGate"
 stack = "typescript"
 evolution_target = "composition"
@@ -828,14 +826,14 @@ composition_url = "https://primals.eco/footprint/"
 notes = "NOT a primal. Express server disappears — primals absorb backend. Browser frontend is the product. RustScript is evidence for pure Rust, not a bridge to it."
 
 [repos.tideGlass]
-org = "protoKarya"
-local_path = "protists/tideGlass"
+org = "sporeGarden"
+local_path = "sporeGarden/tideGlass"
 membrane = "trailing-mirror"
 sync_source = "github"
 sync_priority = "standard"
 category = "protist"
 description = "Sovereign GPS platform — gene perturbation simulator for drug repurposing. barraCuda linear algebra, petalTongue visualization, songBird drawbridge bonds (LINCS, GEO, ChEMBL)."
-github_repo = "protoKarya/tideGlass"
+github_repo = "sporeGarden/tideGlass"
 gate_owner = "flockGate"
 stack = "typescript"
 evolution_target = "composition"
@@ -1387,10 +1385,10 @@ targets = ["x86_64-unknown-linux-musl", "x86_64-unknown-linux-gnu", "x86_64-pc-w
 
 [repos.dromedary]
 org = "ecoPrimals"
-local_path = "primals/dromedary"
+local_path = "ecoPrimals/songBird/ingested/dromedary"
 membrane = "trailing-mirror"
 sync_priority = "standard"
 category = "primal"
 description = "Sovereign reverse proxy, TLS, ACME (17th primal)"
-github_repo = "ecoPrimals/dromedary"
-forgejo_repo = "ecoPrimals/dromedary"
+github_repo = "ecoPrimals/songBird"
+forgejo_repo = "ecoPrimals/songBird"

@@ -153,7 +153,7 @@ footPrint is still TypeScript: 167 files, 26,562 lines.
 
 What the second pass did not retire:
 
-- FAO-56. `daily_et0` locks Example 18 (Uccle, 3.88 mm/day) at a tolerance of 0.25. The paper check in `control/fao56/benchmark_fao56.json` is 0.10. Examples 17 (Bangkok, monthly, soil heat flux 0.14) and 20 (Lyon, missing data) are not `daily_et0`. The Python baseline still runs all three, and `scripts/cross_validate.py` still imports it. The forge clone cannot compile airSpring: the workspace looks for `primals/toadStool`, which is not how this tree is laid out.
+- FAO-56. `daily_et0` locks Example 18 (Uccle, 3.88 mm/day) at a tolerance of 0.25. The paper check in `control/fao56/benchmark_fao56.json` is 0.10. Examples 17 (Bangkok, monthly, soil heat flux 0.14) and 20 (Lyon, missing data) are not `daily_et0`. The Python baseline still runs all three, and `scripts/cross_validate.py` still imports it. The airSpring workspace path is `ecoPrimals/toadStool`. `gardens/` was the old folder name for what is now an org. A crate path is `FORGE/<org>/<repo>`.
 - `protoKarya/cellMembrane/deploy/golgi/scripts/scan_sweep_sort.py` has no Rust twin.
 - Living HUD JavaScript under `site/public/js`.
 
