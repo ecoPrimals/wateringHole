@@ -184,4 +184,10 @@ The taxonomy now names the destination. Living files are `.rs`, rustScript, and 
 | `defendDetroit/publicRecord` HTML | A fossil of filed pages. Not a living face. Stays until the record is written as markdown. |
 | Python and JavaScript | The `ecoPrimals` primal that owns the domain. |
 | What does not compress into a primal | rustScript. Tighter than TypeScript. footPrint already consumes `@protokarya/rustscript`. The package sibling is not in this forge checkout. |
-| footPrint `.ts` | Not a permanent exception. It moves into rustScript, then into Rust where the compiler can take it. |
+## The graph pack, 2 December 2026
+
+`defendDetroit/publicRecord/site/static/graph.json` was 46,095,472 bytes. The same short note was stored on 87,076 proximity edges, and six citation names were stored again on almost every edge. The file is now pack 1: a string dictionary plus `-(index + 1)` for each string value. Numbers, booleans, and null stay numbers. 19,682,168 bytes. The dictionary holds 50,607 strings. Expanding the pack matches the old document. The adjacency list is not a pure projection of the edges (2,693 sources differ), so it stayed inside the pack.
+
+`rhizo_crypt_core::expand_pack` is the law. The two page readers (`squirrel.js`, `investigation-game.js`) expand before they count. `site/public/search_index.en.js` is a Zola build under a gitignored `public/` and was not in the repo.
+
+sporePrint markdown and whitePaper markdown share no hash. sporePrint has no internal copy. whitePaper had 74 letters filed twice (the contact folder and again under `briefs/`, `correspondence/`, or `whitePaper_RootPulse/`). The second path is a one-line pointer at the letter that stays. That shelf is 606,254 bytes smaller. The essays that exist once stayed. They are already markdown.
