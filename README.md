@@ -384,7 +384,7 @@ Stable once shipped — wire formats, capability system, coordination patterns.
 | `ECOSYSTEM_COMMUNICATION_STANDARD.md` | Three-layer coordination (git + impulses + braids) |
 | `PROVENANCE_TRIO_INTEGRATION_GUIDE.md` | rhizoCrypt + loamSpine + sweetGrass wiring |
 
-### `operations/` — Gate Deployment & Mesh Ops (12 standards)
+### `operations/` — Gate Deployment & Mesh Ops (13 standards)
 
 Evolve with infrastructure — deployment, ownership, gate operations.
 
@@ -402,6 +402,7 @@ Evolve with infrastructure — deployment, ownership, gate operations.
 | `REPO_MEMBRANE_BOUNDARY.md` | Inner/outer membrane repo classification |
 | `DISCOVERED_BY_STANDARD.md` | Discovery narrative standard |
 | `SPORE_OWNERSHIP_MATRIX.md` | Spore/gate ownership assignments |
+| `CODE_INVENTORY.md` | Rust, Python, HTML, and CSS by lines and volume, for the next redox wave |
 
 ### `compositions/` — Composition Patterns (6 standards)
 
