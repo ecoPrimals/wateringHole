@@ -5,9 +5,10 @@
 name = "biomeGate"
 hostname = "biomegate"
 status = "enrolling"
+role = "heart"  # pumps render blood to hud.primals.eco (VPS)
 returned = "2026-12-02"
 offline_since = "2026-08-17"
-pattern = "GATE_SPINUP_BLURB ancient + lan-cascade"
+pattern = "GATE_SPINUP ancient + lan-cascade; membrane = Tower Atomic ONLY"
 
 [network]
 lan_wifi = "192.168.4.113/22"
@@ -16,7 +17,9 @@ forgejo_lan = "http://192.168.4.248:3000"
 ssh_to_forgejo = "denied — key needs re-register"
 rustdesk_id = "1744569415"
 rustdesk_relay = "relay.primals.eco:21116"
-wg_pubkey = "laj7VaNwf5k+O8l/E8/c5ePiiGbAr/HYaTImtdDlvAA="
+# WireGuard DEPRECATED (Wave 200+). Do not enroll wg0. LAN is just LAN.
+wireguard = "deprecated"
+membrane = "tower-atomic"
 
 [hardware]
 gpu = "RTX 3090 GA102 0x2204 @ 0000:49:00.0"
@@ -55,12 +58,20 @@ swarmVine = "4722dd8"
 
 [blockers]
 forgejo_ssh = "Permission denied (publickey); no biomegate Forgejo user"
-wave_toml = "listed dead in Wave 179b snapshot — self-reporting enrolling via this head"
-wg_peer = "pubkey ready; await 10.13.37.x assignment"
+wave_toml = "self-reporting enrolling via this head"
 empty_forgejo_mirrors = ["plasmidBin", "whitePaper", "fossilRecord"]
+petalTongue_bin = "not yet installed — next arterial beat for HUD render blood"
+
+[circulation]
+arterial = "Node Atomic (3090) → petalTongue → hud.primals.eco VPS"
+venous = "northGate .147 (operator/capillary) — investigation + Polaris IDE"
+heart_valve = "Tower Atomic (beardog/songbird/skunkbat/swarmvine)"
+northGate_measured = "UP .147 — :11434 :21118 :31415"
+hud_measured = "hud.primals.eco pulse petaltongue=live bpm=72"
 
 [handoffs]
 return = "handoffs/BIOMEGATE_RETURN_REENMESH_DEC2_2026.md"
 reteach = "handoffs/ANCIENT_PATTERNS_RETEACH_DEC2_2026.md"
 bootstrap = "handoffs/BIOMEGATE_BOOTSTRAP_AAR_DEC2_2026.md"
+heart = "handoffs/BIOMEGATE_HEART_RENDER_BLOOD_DEC2_2026.md"
 cascade_script = "scripts/lan-cascade.sh"

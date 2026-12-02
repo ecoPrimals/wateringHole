@@ -112,14 +112,15 @@ Dual NIC: `wlo2` 192.168.4.113/22 + `enp67s0` 192.168.47.99/24.
 - [x] Tower Atomic source build → `~/.local/bin` (depot was Klein face)
 - [x] RustDesk relay confirm (`1744569415` @ `relay.primals.eco:21116`)
 - [x] Write `heads/biomeGate.toml` heartbeat
-- [x] WG pubkey generated (await peer assignment)
 - [x] Ancient patterns reteach + bootstrap AAR + `scripts/lan-cascade.sh`
 - [x] `wave.toml`: biomeGate dead → enrolling (self-report; overwatch confirm)
+- [x] Node Atomic release build (toadStool/coralReef/barraCuda) on 3090
+- [x] **WG deprecated** — struck from checklist; membrane = Tower Atomic only
+- [x] Heart role documented (`BIOMEGATE_HEART_RENDER_BLOOD_DEC2_2026.md`)
 - [ ] **eastGate**: re-add Forgejo SSH key / user for `biomegate@primals.eco`
 - [ ] Repoint/push once SSH works; keep `lan` for HTTP fallback
-- [ ] WG `10.13.37.x` assignment + handshake
-- [ ] Node Atomic release build (toadStool/coralReef/barraCuda) on 3090
-- [ ] Ampere SM86 path: sovereign/VFIO vs vendor nvidia for mesh compute
+- [ ] petalTongue install + arterial render path → hud.primals.eco (VPS)
+- [ ] Ampere SM86: sovereign/VFIO vs vendor nvidia for mesh compute
 
 ---
 

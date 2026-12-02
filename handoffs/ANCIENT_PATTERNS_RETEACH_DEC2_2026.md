@@ -105,13 +105,19 @@ Ancient Phase 4 expects relay config. biomeGate already had:
 
 Do not "fix" what already works; **measure and record**.
 
-## Pattern 6 — WireGuard pubkey before peer assignment
+## Pattern 6 — WireGuard is DEPRECATED — Tower Atomic is the membrane
 
-```bash
-wg genkey | tee privatekey | wg pubkey  # send pubkey to eastGate
-```
+Wave 200+: `WireGuard DISABLED — LAN is just LAN`. Do **not** generate `wg0`
+keys or wait on `10.13.37.x`. GATE_SPINUP Phase 3b is fossil.
 
-Do not invent AllowedIPs. Overwatch assigns `10.13.37.x`.
+Membrane = **Tower Atomic** (bearDog + songBird + skunkBat + swarmVine) over
+plain LAN + BTSP/BirdSong. RustDesk remains the human remote sense
+(`relay.primals.eco`).
+
+biomeGate role after return: **heart** — Node Atomic on the 3090 pumps
+render blood to `hud.primals.eco` (VPS face). northGate is venous/capillary
+(attention, investigation, Polaris IDE). See
+`BIOMEGATE_HEART_RENDER_BLOOD_DEC2_2026.md`.
 
 ## Pattern 7 — Write the wateringHole as you go
 

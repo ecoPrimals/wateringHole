@@ -20,7 +20,7 @@ biomeGate returned after ~3.5 months offline with **RTX 3090 only**. Followed an
 | 1 Sync | ✅ | 46 repos with `.git`; 16/16 primals ff to lan tip |
 | 2 Build Tower | ✅ | beardog/songbird/skunkbat/swarmvine release → `~/.local/bin` |
 | 2 Depot | ❌ face | depot.primals.eco returns HTML 200 — fell through to source (correct) |
-| 3 Enrollment | ⏳ | WG pubkey generated; mesh IP not assigned; Forgejo user missing |
+| 3 Enrollment | ⏳ | Forgejo user missing; **WG deprecated** — membrane = Tower Atomic only |
 | 4 RustDesk | ✅ | ID `1744569415`, relay `relay.primals.eco:21116`, service up |
 | Ampere smoke | ✅ | `cargo check -p toadstool-cylinder`; nvidia-smi 3090 / SM 8.6 |
 | Node Atomic build | ✅ | coralreef + toadstool release installed; barraCuda lock conflict fixed then built |
@@ -55,9 +55,10 @@ Diverged then aligned to `lan/main` with `biomeGate-local-20261202` branches: `l
 
 ```
 SSH: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEapXduUxRhY4pWN+hhWtKzZP81ko0Kprhjm73yN90z4 biomegate@primals.eco
-WG:  laj7VaNwf5k+O8l/E8/c5ePiiGbAr/HYaTImtdDlvAA=
 RustDesk ID: 1744569415
 ```
+
+**WireGuard**: deprecated (Wave 200+). A WG pubkey was generated during bootstrap in error; discard. Membrane = Tower Atomic over LAN.
 
 ---
 
@@ -67,16 +68,17 @@ RustDesk ID: 1744569415
 2. **Cascade without push.** Enrollment progress is not gated on write access.
 3. **Correct HARDWARE.md in-session.** Role fossils schedule wrong work.
 4. **Re-teach docs belong in wateringHole**, not only in chat — so sleeping gates wake into grammar.
+5. **WireGuard is fossil.** Do not re-teach `wg0` / `10.13.37.x`. Tower Atomic is the membrane.
 
 ---
 
 ## Remaining (needs eastGate / overwatch)
 
 1. Register Forgejo SSH key / recreate `biomegate` user  
-2. Assign WireGuard `10.13.37.x` and peer on membrane hub  
-3. Flip `wave.toml` `biomeGate` dead → enrolling/online (eastGate writer)  
-4. Confirm depot real path or rebuild musl bins for Ampere gate  
-5. Optional: Node Atomic build (toadStool/coralReef/barraCuda release) once Tower stays green  
+2. Flip `wave.toml` `biomeGate` dead → enrolling/online (eastGate writer)  
+3. Confirm depot real path or rebuild musl bins for Ampere gate  
+4. Heart path: petalTongue on biomeGate → render blood → hud.primals.eco (VPS)  
+5. Coordinate with northGate (venous / capillary) via wateringHole — no WG
 
 ---
 
