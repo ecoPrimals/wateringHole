@@ -225,3 +225,7 @@ Living code lines (skip `.git`, `target`, `node_modules`, `ingested`, `fossilRec
 Not 80/20. Rust is already past eighty. TypeScript is a thin footPrint shelf, not a fifth of the forge. Other code is the redox still open. Markdown is 7,234 files / 1,561,610 lines and is not in the code mix.
 
 Size law (also in the taxonomy): **100 to 1000 lines**. Over 1000, even for `.md`, becomes a bound book of pages. Under 100 amalgamates or gets pruned (covers and `index.md` may stay short). First bind wave: **94** fat markdown files → **255** pages.
+
+## FORGE face on nestgate.io
+
+Org layers, type length, and the three mirrors (local, GitHub, Willis) are live at `https://nestgate.io/forge`. Canon: `foundations/REPO_FAMILY_TREE.md`, `foundations/FORGE_MIRRORS.md`. petalTongue emits the forge face with the tube pages. GitHub living repos for the six orgs match local (48). Willis stays another agent's forge.

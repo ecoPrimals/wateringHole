@@ -2,9 +2,44 @@
 
 **Purpose:** The org and repo placement another team clones in order to work beside this one.
 **Date:** 2 December 2026
-**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model and the file-type law. Living files are Rust, rustScript, and Markdown. This file is where the layers sit as git repos.
+**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model and the file-type law. Living files are Rust, rustScript, and Markdown. This file is where the layers sit as git repos. The three mirrors are [FORGE_MIRRORS.md](FORGE_MIRRORS.md). The live face is [https://nestgate.io/forge](https://nestgate.io/forge).
 
 Pull this repo first. The tree below is the setup.
+
+## Org layers → system above
+
+```
+                 nestgate.io / Gaia / hud
+                         ▲
+            petalTongue renders · wateringHole desk
+                         ▲
+     ┌───────────┬───────┴────────┬────────────┬──────────┐
+     │           │                │            │          │
+ecoPrimals  syntheticChemistry  sporeGarden  protoKarya  cases
+ primals       springs          growth        deploy     Detroit +
+ + desk                                         later     amicus
+```
+
+| Layer | Org | Feeds |
+|-------|-----|-------|
+| Primal | `ecoPrimals` | Capability. Rust mass. Desk + nestgate.io face. |
+| Spring | `syntheticChemistry` | Proof. Paper baselines until Rust locks them. |
+| Garden (growth) | `sporeGarden` | Products still forming. rustScript lives here in footPrint. |
+| Garden (later) | `protoKarya` | Settled deploy and organism. |
+| Record | `defendDetroit`, `amicusContra` | Evidence shelves. Fossil HTML allowed until rewritten as markdown. |
+
+Type length and content (living lines, 2 December 2026):
+
+| Org | `.rs` lines | `.ts` | other code | `.md` lines |
+|-----|------------:|------:|-----------:|------------:|
+| ecoPrimals | 3,658,490 | 0 | 45,657 | 580,458 |
+| syntheticChemistry | 1,277,696 | 0 | 122,709 | 403,791 |
+| protoKarya | 353,031 | 0 | 179,271 | 177,805 |
+| sporeGarden | 8,744 | 26,562 | 1,881 | 3,206 |
+| amicusContra | 0 | 0 | 23,738 | 232,965 |
+| defendDetroit | 3,540 | 0 | 16,874 | 163,786 |
+
+Whole forge code mix: **89% Rust**, **0.45% TypeScript**, **10.6% other**. Size law: 100–1000 lines per living chapter; longer markdown is a bound book.
 
 ```
 FORGE/
@@ -17,7 +52,7 @@ FORGE/
   ecoPrimal/             personal forks only. ludoSpring here is a fossil
 ```
 
-On this machine the root is `C:\Development\FORGE`. Another machine uses the same shape: one folder named for the GitHub org, and the repo inside it. The Desktop is not this tree.
+On this machine the root is `C:\Development\FORGE`. Another machine uses the same shape: one folder named for the GitHub org, and the repo inside it. The Desktop is not this tree. Willis is a third mirror and belongs to another agent.
 
 ```
 git clone git@github.com:ecoPrimals/wateringHole.git FORGE/ecoPrimals/wateringHole
