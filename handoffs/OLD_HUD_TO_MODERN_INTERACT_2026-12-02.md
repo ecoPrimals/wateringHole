@@ -17,12 +17,22 @@
 | `senses-classic.html` | Ancient 3422-line chipmunk/klein body preserved |
 | `pages-visit.html` + hoist root | github.io/hud → free-float visit |
 
+## Cut 2 (same day)
+
+| Move | Into |
+|------|------|
+| Full Dual Totality redox (28 WAN + pack harvest) → **102** modules | `js/redox` + `static/js/redox` |
+| `senses.html` script list = living_shells stack | Dual Totality complete locally |
+| `membrane.html`, `alexandria.html`, `anchor.html`, `tube.html` | Earth instruments |
+| Nested `sporeprint/**` (587) | **stripped** → science visit bounce |
+| `gaia-ide.html` | bounce → `/ide.html` |
+| lithosphere + @HOME law JSON | `static/js` + `static/data/reality` |
+
 ## Still open
 
-1. Gate reload so `hud.primals.eco` serves hud repo / updated static (Klein + beneath).
+1. Gate reload / golgi pull so WAN free-float serves this cut.
 2. Re-run pages-hoist so Pages root is `pages-visit.html`.
-3. Strip nested `site/public/sporeprint/**` from Earth deploy (science visit only).
-4. Pull remaining Dual Totality redox organs still only on gate (mercator, noaa, …).
+3. Long JS → rustScript (globe-core etc.) continues separately.
 
 ## Identity
 
