@@ -26,16 +26,15 @@
 
 | Remote | Status |
 |--------|--------|
-| GitHub `ecoPrimals/hud` HTTPS | blocked — no interactive creds; stored PAT **expired Aug 2026** |
-| GitHub SSH | `Permission denied (publickey)` |
-| Forgejo LAN `:3000` | HTTP 200 API; git push needs user/pass or SSH key for `biomegate` |
+| GitHub `ecoPrimals/hud` `main` | ✅ pushed `825dded6d` (merge + heart-artery + petal restore) |
+| GitHub `ecoPrimals/wateringHole` `main` | ❌ non-ff — **0 shared base** with Klein LAN history |
+| GitHub WH branch | ✅ `biomeGate/heart-render-scale` (PR: `/pull/new/biomeGate/heart-render-scale`) |
+| Forgejo LAN `:3000` | HTTP 200 API; git push still needs user/pass or SSH for `biomegate` |
 | Forgejo `git.primals.eco` | SSH denied |
-
-Local commits land; public push waits on renewed GitHub PAT or registered SSH key (`biomegate@primals.eco`).
 
 ## Next arterial beats
 
-1. Renew GitHub PAT / register SSH → push hud + wateringHole.  
+1. Open/merge WH PR from `biomeGate/heart-render-scale`, or rebase absorb onto GitHub WH main via path checkout.  
 2. Fix petalTongue `physics_bridge` so `compute.dispatch` carries `{op, …params}` for tessellate/project.  
 3. Cut #6: CUD bioreactor exon → `globe-bioreactor.js` once `G.metalBands` is assigned before drawModules.  
 4. eastGate/VPS Caddy upstream → `192.168.4.113:8090`.  
