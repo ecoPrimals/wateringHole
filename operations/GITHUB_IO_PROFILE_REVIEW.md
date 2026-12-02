@@ -25,8 +25,8 @@
 | `https://protokarya.github.io/sporePrint/` | 200 | **Science home** (Zola). Brand `sporeprint.primals.eco` already redirects here. | **YES — stay on Pages** |
 | `https://ecoprimals.github.io/nestgate.io/` | 200 | **Tube home** (Klein / MCP / snaps). `nestgate.io` redirects here. | YES as tube face |
 | `https://ecoprimals.github.io/nestgate.io/forge/` | 200 | **FORGE taxonomy** shelf on tube Pages | YES with tube |
-| `https://ecoprimals.github.io/hud/` | 200 | Old HUD Pages mirror / IDE trails (`gaia-ide.html` still cited in handoffs) | **REVIEW** — free-float conflict |
-| `https://ecoprimals.github.io/hud/gaia-ide.html` | 200 | Sovereign IDE face on Pages | **REVIEW** — belongs with Earth or Polaris? |
+| `https://ecoprimals.github.io/hud/` | visit | Bounce → `hud.primals.eco` (`pages-visit.html` hoist root) | **COLLAPSED** — visit only |
+| `https://ecoprimals.github.io/hud/gaia-ide.html` | fossil | Prefer `/ide.html` on free-float Earth | **VISIT** → `hud.primals.eco/ide.html` |
 | `https://ecoprimals.github.io/` | 200 | Org user-site (`ecoPrimals.github.io` **archived** repo) | Fossil / bounce — not a living home |
 | `sporegarden.github.io` / `syntheticchemistry.github.io` / `defenddetroit.github.io` | 404 | No org user-site | Empty |
 

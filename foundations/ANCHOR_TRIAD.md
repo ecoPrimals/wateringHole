@@ -93,7 +93,7 @@ Nested inside D. Three ways of looking at the same organism. They do not compete
 1. **Push living work to D** — never leave the only copy off GitHub for face/law/deploy.
 2. **sporePrint stays on github.io** — Science Pages home inside A, owned by protoKarya in D.
 3. **Tube taxonomy stays on nestgate Pages** — `/forge/` under tube, owned by ecoPrimals in D.
-4. **HUD OUT** — `hud.primals.eco` is the Earth breath; `ecoprimals.github.io/hud` must not claim a second origin (redirect/visit/fossil in a later cut).
+4. **HUD OUT** — `hud.primals.eco` is the Earth breath; `ecoprimals.github.io/hud` visits via `pages-visit.html` (pages-hoist root). Not a second origin.
 5. **Willis reads D; Willis is not D.**
 
 ---

@@ -29,6 +29,7 @@ Willis remains another agent's forge mirror, not a second content origin for the
 
 ## Not dual home
 
-- `primals.eco` (Gaia organism) and `ecoprimals.github.io/hud` (HUD face) are related visits, different bodies.
+- `primals.eco` (Gaia organism) and free-float `hud.primals.eco` (Earth HUD) are related visits, different bodies.
+- `ecoprimals.github.io/hud` is a **visit/bounce** to `hud.primals.eco` (ANCHOR_TRIAD · HUD out) — not a second Earth origin.
 - Case flats once nested under Gaia were visitors; the case orgs are the homes.
 - GitHub Pages for a repo that already is the origin is the face of that origin, not a second home — once `base_url` and homepage name it.
