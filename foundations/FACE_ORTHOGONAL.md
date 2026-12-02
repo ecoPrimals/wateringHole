@@ -24,9 +24,12 @@ Kevin already wrote the parity line: **sporePrint keeps science. kevin keeps ME.
 4. **Investigation shelves are not a fifth mouth on HUD.** Detroit / tuebor / publicRecord are case faces. HUD may link; it does not host their landing.
 5. **Busy ≠ full.** Full means the face has its whole job. Busy means other jobs leaked in. Cut the leak.
 
-## Entry redox (this wave)
+## Entry redox (executed)
 
 - Nestgate index: tube nav only; outbound rail to ME / Science / Earth.
-- HUD (`primals.html`): Earth instruments only; outbound rail; investigation + science piles leave.
+- Nestgate `senses.html` / `paintings.html`: redirect to Earth (HUD) — not nested in tube.
+- HUD Gaia `primals.html` + `ecoPrimals/hud` index: Earth instruments only; outbound rail.
+- HUD public: non-Earth pages quarantined to `held/other-mouths/{science,me,tube,record,misc}/`.
 - Kevin (`resume.html`): ME + outbound rail.
 - sporePrint: science hero; outbound rail; case noise out of the first viewport.
+- Gate: `dromedary.toml` names `hud.primals.eco` and `kevin.primals.eco` before the `*.primals.eco` catch-all.
