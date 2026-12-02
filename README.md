@@ -350,7 +350,7 @@ Zero C dependencies eliminates entire classes of memory safety vulnerabilities. 
 - **`GLOSSARY.md`** — Definitive ecosystem terminology
 - **`ORTHOGONAL_DIMENSIONS_REVIEW.md`** — Active dimensional review tool
 
-### `foundations/` — Architectural Invariants (9 standards)
+### `foundations/` — Architectural Invariants (10 standards)
 
 Long-term architectural standards — rarely change.
 
@@ -364,6 +364,7 @@ Long-term architectural standards — rarely change.
 | `OVERWATCH_POSITION_STANDARD.md` | Floating coordination position |
 | `LICENSING_AND_COPYLEFT.md` | scyBorg copyleft framework |
 | `PRIMAL_SPRING_GARDEN_TAXONOMY.md` | Primal / spring / garden / tool taxonomy |
+| `REPO_FAMILY_TREE.md` | Org and repo tree. Pull this, then clone `FORGE/<org>/<repo>` |
 | `SECRETS_AND_SEEDS_STANDARD.md` | Seed and credential management |
 
 ### `protocols/` — Wire Protocols & IPC (10 standards)
