@@ -14,7 +14,7 @@ FORGE/
   defendDetroit/         the Detroit record
   amicusContra/          the case shelf
   sporeGarden/           org profile only
-  ecoPrimal/             the personal shelf, including the reduced ludoSpring catalog
+  ecoPrimal/             personal forks only. ludoSpring here is a fossil
 ```
 
 On this machine the root is `C:\Development\FORGE`. Another machine uses the same shape: one folder named for the GitHub org, and the repo inside it. The Desktop is not this tree.
@@ -36,7 +36,7 @@ syntheticChemistry/ludoSpring
 
 `syntheticChemistry/ludoSpring` is the parent. The local Kenshi history is 96 commits and opens at the ludoSpring inception. `protoKarya/kenshi.reborn` is the child name on GitHub. That GitHub repo is public and still empty. The 96 commits have not been published. Clone the parent for the science. Do not treat the empty child as the desk.
 
-`ecoPrimal/ludoSpring` is a different shelf: the reduced public catalog. It is not the parent and it is not the child. The full desktop history must not be pushed onto it.
+`ecoPrimal/ludoSpring` is a fossil as of 2 December 2026. Its catalog now lives in the parent as `play/` and `blender/`. Do not reopen it as a second ludoSpring.
 
 ---
 
@@ -58,7 +58,7 @@ syntheticChemistry/ludoSpring
 
 ### Already inside a parent
 
-These protoKarya repos still exist. Their bodies were copied into the parent under `ingested/<name>/` on 2 December 2026. Clone the parent. Do not also clone the extra.
+These protoKarya repos are archived. Their bodies are in the parent under `ingested/<name>/`. Clone the parent.
 
 | Extra | Parent |
 |-------|--------|
@@ -78,9 +78,9 @@ These protoKarya repos still exist. Their bodies were copied into the parent und
 
 | Repo | Why it is not in a parent |
 |------|---------------------------|
-| `ecoPrimals` | A snapshot of the organism. The living copy is `protoKarya/Gaia` plus the split org repos |
-| `deploy-fabric` | An older snapshot of the same organism |
-| `seaFloor` | A gate map that names places. It was left as the only copy |
+| `ecoPrimals` | Archived. A snapshot of the organism. The living copy is `protoKarya/Gaia` plus the split org repos |
+| `deploy-fabric` | Archived. An older snapshot of the same organism |
+| `seaFloor` | Still the only copy. A gate map that names places. It was not archived |
 
 ---
 
@@ -122,7 +122,7 @@ One repo per spring.
 
 | Repo | What it is |
 |------|------------|
-| `ludoSpring` | Game science. Parent of `kenshi.reborn`. Holds `ingested/inkFish`, `ingested/esotericWebb`, `ingested/atlasHugged` |
+| `ludoSpring` | The one ludoSpring. Parent of `kenshi.reborn`. Holds `play/`, `blender/`, and `ingested/inkFish`, `ingested/esotericWebb`, `ingested/atlasHugged` |
 | `hotSpring` | Computational physics. Holds `ingested/initioChem` |
 | `wetSpring` | Metagenomics and analytical chemistry. Holds `ingested/helixVision` and `ingested/blueFish` |
 | `neuralSpring` | ML primitives |
@@ -143,10 +143,10 @@ One repo per spring.
 
 | Org | Clone | Leave |
 |-----|-------|-------|
-| `defendDetroit` | `publicRecord`, `tuebor`, `detroit` | |
-| `amicusContra` | `mi7-brief`, `bluegate-tenancy`, `clutch`, `lansing`, `tuebor-local`, `guerillaGorilla`, `lansingPride` | `defendDetroit`, `talos`, `scyBorg`, `poison-pill`, `briefs` are empty names. The Detroit record is the `defendDetroit` org |
+| `defendDetroit` | `publicRecord`, `tuebor`, `detroit` | `tuebor` holds the old `tuebor-local` scan scripts in `archive/` |
+| `amicusContra` | `mi7-brief`, `bluegate-tenancy`, `clutch`, `lansing`, `guerillaGorilla`, `lansingPride` | `tuebor-local`, `defendDetroit`, `talos`, `scyBorg`, `poison-pill`, and `briefs` are archived. The Detroit record is the `defendDetroit` org |
 | `sporeGarden` | `.github` only | The products that used to be described as sporeGarden are the ingested bodies above |
-| `ecoPrimal` | `ludoSpring` only if the reduced catalog is the shelf you want | `TormentNexus` and `brainchip_devhub` are forks. `ecoPrimal` is the profile README |
+| `ecoPrimal` | nothing for setup | `ludoSpring` is archived. `TormentNexus` and `brainchip_devhub` are forks. `ecoPrimal` is the profile README |
 
 ---
 
@@ -155,9 +155,9 @@ One repo per spring.
 1. Clone `ecoPrimals/wateringHole` and read this file.
 2. Make `FORGE/` and one directory per org.
 3. Clone the living repos into `FORGE/<org>/<repo>`.
-4. Read an ingested body from the parent. Do not clone the extra protoKarya repo as a second copy.
-5. For the Kenshi line, clone `syntheticChemistry/ludoSpring`. The child repo `protoKarya/kenshi.reborn` is the name, and the history is not on GitHub yet.
-6. Do not push the full ludoSpring history onto `ecoPrimal/ludoSpring`.
-7. Do not clone `protoKarya/ecoPrimals`, `protoKarya/deploy-fabric`, or `protoKarya/seaFloor` in order to set up.
+4. Read an ingested body from the parent. The extra protoKarya repo is archived.
+5. For the Kenshi line, clone `syntheticChemistry/ludoSpring`. The catalog is `play/`. The child repo `protoKarya/kenshi.reborn` is the name, and the history is not on GitHub yet.
+6. Do not clone an archived fossil. `ecoPrimal/ludoSpring` is one of them.
+7. `protoKarya/seaFloor` is the one held repo that is still open, because it is the only copy of that map.
 
 The May 2026 membrane list (`operations/REPO_MEMBRANE_BOUNDARY.md`) still places gardens in a sporeGarden org. That placement is older than this tree. This file is the placement to clone.
