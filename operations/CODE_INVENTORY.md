@@ -211,3 +211,17 @@ Gaia nested `hud/` is gone. Eastgate-only faces moved to `eastgate-hud-live.html
 `defendDetroit/detroit` is a pointer at publicRecord. Duplicate JS left; `network-graph-layout.js` moved into publicRecord.
 
 Exact copies removed: Gaia/sporePrint suncloud page, Gaia pixel-tour-server nests, Gaia phase1 membrane-lens, three plumed archive copies of `FES_from_Reweighting.py` (reference stays).
+
+## Mix and size law, 2 December 2026
+
+Living code lines (skip `.git`, `target`, `node_modules`, `ingested`, `fossilRecord`, generated `public`):
+
+| Kind | Files | Lines | Share of code |
+|------|------:|------:|--------------:|
+| `.rs` | 19,504 | 5,301,501 | **89.00%** |
+| `.ts` | 168 | 26,805 | 0.45% |
+| other (`.py` `.js` `.mjs` `.css` `.html`) | 2,286 | 628,277 | 10.55% |
+
+Not 80/20. Rust is already past eighty. TypeScript is a thin footPrint shelf, not a fifth of the forge. Other code is the redox still open. Markdown is 7,234 files / 1,561,610 lines and is not in the code mix.
+
+Size law (also in the taxonomy): **100 to 1000 lines**. Over 1000, even for `.md`, becomes a bound book of pages. Under 100 amalgamates or gets pruned (covers and `index.md` may stay short). First bind wave: **94** fat markdown files → **255** pages.

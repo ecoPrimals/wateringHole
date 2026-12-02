@@ -18,7 +18,7 @@ A living file is one of these. Nothing else is a destination.
 | **rustScript** | `@protokarya/rustscript`, already consumed by `sporeGarden/footPrint` | What does not compress into a primal yet. Tighter than TypeScript. The Rust compiler is the teacher: a module the compiler can express moves to `.rs`. What it cannot express yet stays here and gets smaller. |
 | **Markdown** | `.md`, rendered live by `ecoPrimals/petalTongue` | What a person reads. CSS and HTML become this. petalTongue already renders it (`content-direct`, `pulldown-cmark`). |
 
-Not living types: `.py`, `.js`, `.mjs`, `.css`, `.html`, `.ts`. They are the work.
+Not living types: `.py`, `.js`, `.mjs`, `.css`, `.html`, `.ts`. They are the work. The destination mix is **Rust and rustScript**, with other code driven toward **0%**. TypeScript is not a permanent 20% shelf; footPrint moves through rustScript into Rust. A census is not a target: on 2 December 2026 living code lines were about **89% `.rs`**, **0.45% `.ts`**, **10.6% other**.
 
 ```
 Python or JavaScript that compresses  →  .rs in the primal
@@ -29,6 +29,17 @@ CSS and HTML                           →  .md, rendered live by petalTongue
 rustScript is the package footPrint already imports: `Result`, `Option`, `RefCell`, `Brand`, `Owned`, `Iter`, `RustVec`, `Cow`, `channel`. footPrint declares it as `file:../rustscript`. This forge checkout does not contain that sibling, and `src/rustscript/` inside footPrint was removed when the package was extracted. The next rustScript wave puts the package back beside footPrint and tightens it. Do not add new TypeScript.
 
 `defendDetroit/publicRecord` HTML is a fossil of filed pages. It is not a living face and it is not a fourth type. It stays until the record is written as markdown.
+
+## File size law
+
+Every living file aims for **100 to 1000 lines**.
+
+| Bound | Rule |
+|------:|------|
+| **1000** | Maximum. Even markdown. A longer essay is a **bound book**: a folder of pages (`page_01.md` …) plus `index.md`. The old path becomes a cover that points at the book. |
+| **100** | Minimum for a living chapter or module. Shorter orphans are pruned or amalgamated into a parent. Book covers, `index.md`, and one-line pointers may stay short — they are binding, not chapters. |
+
+Rust modules under 100 lines are not mass-deleted; they amalgamate into the parent module when the redox reaches that crate. Markdown and HTML stubs under 100 lines that are not covers get pruned.
 
 ---
 
