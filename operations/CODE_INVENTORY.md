@@ -173,3 +173,15 @@ These two are the target, and they go into Rust through petalTongue. `publicReco
 | `ecoPrimals/nestgate.io` | 9,330 | 74 |
 
 nestgate.io is the face we start with. petalTongue `nestgate_faces()` emits the four tube pages (`index`, `signal`, `atlas`, `tube`). Senses and paintings stay snapshot bodies. The hoist script that had been pasted into every page is one file, `static/js/gaia-hoist.js`. The sheet on the Pages site remains `senses-redox.css`, owned by `nestgate_css()`. Gaia's `senses-redox.css` is a different sheet, the trefoil chrome, and is the next one.
+
+## Three file types, 2 December 2026
+
+The taxonomy now names the destination. Living files are `.rs`, rustScript, and `.md`. The shelves above are the work, not a fourth type.
+
+| Shelf | Destination |
+|-------|-------------|
+| CSS and HTML on Gaia, hud, nestgate.io, wateringHole | Markdown. petalTongue renders it live. |
+| `defendDetroit/publicRecord` HTML | A fossil of filed pages. Not a living face. Stays until the record is written as markdown. |
+| Python and JavaScript | The `ecoPrimals` primal that owns the domain. |
+| What does not compress into a primal | rustScript. Tighter than TypeScript. footPrint already consumes `@protokarya/rustscript`. The package sibling is not in this forge checkout. |
+| footPrint `.ts` | Not a permanent exception. It moves into rustScript, then into Rust where the compiler can take it. |

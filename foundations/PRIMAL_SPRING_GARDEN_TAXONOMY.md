@@ -4,7 +4,31 @@
 ecosystem — their roles, ownership boundaries, interaction contracts, and the
 co-evolution loop that drives ecosystem progress.
 
-**Last Updated:** 2 December 2026. The three layers below still hold. The living repo placement is [REPO_FAMILY_TREE.md](REPO_FAMILY_TREE.md), not the May examples in the garden row. `esotericWebb`, `blueFish`, `helixVision`, and `initioChem` were ingested into their parents. `sporeGarden` is the growth bench (`footPrint`, `tideGlass`, `kenshi.reborn`). `protoKarya` is the later evolution and deployment line. Code volume over this day is in [../operations/CODE_INVENTORY.md](../operations/CODE_INVENTORY.md).
+**Last Updated:** 2 December 2026. Two axes. The file types are the redox. The layers are where a repo sits. Placement is [REPO_FAMILY_TREE.md](REPO_FAMILY_TREE.md). Volume is [../operations/CODE_INVENTORY.md](../operations/CODE_INVENTORY.md).
+
+---
+
+## Three file types
+
+A living file is one of these. Nothing else is a destination.
+
+| Type | Where it lives | What it is |
+|------|----------------|------------|
+| **Rust** | `.rs`, in the `ecoPrimals` primal that owns the domain | The compressed form. Python and JavaScript move here. |
+| **rustScript** | `@protokarya/rustscript`, already consumed by `sporeGarden/footPrint` | What does not compress into a primal yet. Tighter than TypeScript. The Rust compiler is the teacher: a module the compiler can express moves to `.rs`. What it cannot express yet stays here and gets smaller. |
+| **Markdown** | `.md`, rendered live by `ecoPrimals/petalTongue` | What a person reads. CSS and HTML become this. petalTongue already renders it (`content-direct`, `pulldown-cmark`). |
+
+Not living types: `.py`, `.js`, `.mjs`, `.css`, `.html`, `.ts`. They are the work.
+
+```
+Python or JavaScript that compresses  →  .rs in the primal
+What does not compress                 →  rustScript, then the compiler shows the next move into .rs
+CSS and HTML                           →  .md, rendered live by petalTongue
+```
+
+rustScript is the package footPrint already imports: `Result`, `Option`, `RefCell`, `Brand`, `Owned`, `Iter`, `RustVec`, `Cow`, `channel`. footPrint declares it as `file:../rustscript`. This forge checkout does not contain that sibling, and `src/rustscript/` inside footPrint was removed when the package was extracted. The next rustScript wave puts the package back beside footPrint and tightens it. Do not add new TypeScript.
+
+`defendDetroit/publicRecord` HTML is a fossil of filed pages. It is not a living face and it is not a fourth type. It stays until the record is written as markdown.
 
 ---
 
@@ -70,12 +94,7 @@ to the ecosystem.
 - Primal source code (zero compile-time coupling)
 - The definitive implementation of any primitive (that's the primal's job)
 
-**Evolution pipeline:**
-```
-Python baseline → Rust validation → barraCuda CPU → barraCuda GPU
-→ fused TensorSession → sovereign dispatch → primal composition
-→ ecosystem co-evolution
-```
+**Evolution pipeline:** a spring proves a primal. The file that proves it still ends as Rust, rustScript, or Markdown. A Python paper baseline stays only until the Rust tests cover the paper. It is not a fourth living type.
 
 ### Gardens
 

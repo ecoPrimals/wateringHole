@@ -2,7 +2,7 @@
 
 **Purpose:** The org and repo placement another team clones in order to work beside this one.
 **Date:** 2 December 2026
-**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model (primal, spring, garden). This file is where those layers sit as git repos.
+**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model and the file-type law. Living files are Rust, rustScript, and Markdown. This file is where the layers sit as git repos.
 
 Pull this repo first. The tree below is the setup.
 
