@@ -1,0 +1,45 @@
+{
+  "schema": "gaia.librarian.references/v1",
+  "gate": "westGate",
+  "state": "quarantined",
+  "reason": "credentials previously committed to public history",
+  "rotation_required": true,
+  "credentials": {
+    "ncbi": {
+      "handle": "pocketbook://ncbi/api-key",
+      "state": "null"
+    },
+    "synapse": {
+      "handle": "pocketbook://synapse/personal-access-token",
+      "state": "null"
+    },
+    "copernicus_cds": {
+      "handle": "pocketbook://copernicus-cds/api-key",
+      "state": "null"
+    },
+    "cosmic": {
+      "handle": "pocketbook://cosmic/basic-auth",
+      "state": "null"
+    },
+    "brenda": {
+      "handle": "pocketbook://brenda/soap-credential",
+      "state": "null"
+    },
+    "disgenet": {
+      "handle": "pocketbook://disgenet/api-key",
+      "state": "null"
+    },
+    "ecocyc": {
+      "handle": "pocketbook://ecocyc/subscription",
+      "state": "null"
+    },
+    "omim": {
+      "handle": "pocketbook://omim/api-key",
+      "state": "null"
+    },
+    "msigdb": {
+      "handle": "pocketbook://msigdb/account",
+      "state": "null"
+    }
+  }
+}
