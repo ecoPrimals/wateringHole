@@ -1,0 +1,61 @@
+# biomeGate head — written only by this gate
+# Last measured: 2026-12-02T20:10Z
+
+[gate]
+name = "biomeGate"
+hostname = "biomegate"
+status = "enrolling"
+returned = "2026-12-02"
+offline_since = "2026-08-17"
+pattern = "GATE_SPINUP_BLURB ancient + lan-cascade"
+
+[network]
+lan_wifi = "192.168.4.113/22"
+lan_wired = "192.168.47.99/24"
+forgejo_lan = "http://192.168.4.248:3000"
+ssh_to_forgejo = "denied — key needs re-register"
+rustdesk_id = "1744569415"
+rustdesk_relay = "relay.primals.eco:21116"
+wg_pubkey = "laj7VaNwf5k+O8l/E8/c5ePiiGbAr/HYaTImtdDlvAA="
+
+[hardware]
+gpu = "RTX 3090 GA102 0x2204 @ 0000:49:00.0"
+compute_cap = "8.6"
+vram_mib = 24576
+driver = "nvidia 580.196.07"
+ram_gib = 125
+note = "HBM2 crankshaft profile retired; Ampere-only after swap lockup"
+
+[tower]
+beardog = "installed ~/.local/bin (release 8.7MB)"
+songbird = "installed ~/.local/bin (release 25.3MB)"
+skunkbat = "installed ~/.local/bin; health runs"
+swarmvine = "installed ~/.local/bin 0.1.0"
+depot = "klein-face — source build used"
+
+[workspace]
+gate_file = "biomeGate"
+repos_with_git = 46
+wateringHole = "804c4de0d+"
+toadStool = "cd6820e0a"
+coralReef = "932ab55"
+barraCuda = "fb2170f3"
+nestGate = "bc97e92c"
+biomeOS = "6aa0eb1a"
+petalTongue = "ea7751dc"
+bearDog = "4d3723782"
+songBird = "2c185a5d"
+skunkBat = "86bd9cb"
+swarmVine = "4722dd8"
+
+[blockers]
+forgejo_ssh = "Permission denied (publickey); no biomegate Forgejo user"
+wave_toml = "listed dead in Wave 179b snapshot — self-reporting enrolling via this head"
+wg_peer = "pubkey ready; await 10.13.37.x assignment"
+empty_forgejo_mirrors = ["plasmidBin", "whitePaper", "fossilRecord"]
+
+[handoffs]
+return = "handoffs/BIOMEGATE_RETURN_REENMESH_DEC2_2026.md"
+reteach = "handoffs/ANCIENT_PATTERNS_RETEACH_DEC2_2026.md"
+bootstrap = "handoffs/BIOMEGATE_BOOTSTRAP_AAR_DEC2_2026.md"
+cascade_script = "scripts/lan-cascade.sh"

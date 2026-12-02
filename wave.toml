@@ -19,10 +19,12 @@ publisher = "eastGate-overwatch"
 online = ["eastGate", "graftGate", "southGate", "ironGate", "blueGate"]
 degraded = []
 validation = ["swiftGate", "grapheneGate"]
-enrolling = []
+# biomeGate self-report Dec 2 2026 — returned Ampere-only; see heads/biomeGate.toml
+# eastGate overwatch: confirm and take sole-writer ownership of this flip
+enrolling = ["biomeGate"]
 dormant = ["sporeGate"]
 offline = ["northGate"]
-dead = ["golgi", "flockGate", "westGate", "strandGate", "biomeGate"]
+dead = ["golgi", "flockGate", "westGate", "strandGate"]
 
 [houses]
 house1_brain = ["eastGate", "graftGate", "southGate", "ironGate", "blueGate", "sporeGate"]

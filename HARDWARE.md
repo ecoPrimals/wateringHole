@@ -1,6 +1,6 @@
 # ecoPrimals Hardware Profile — Running Inventory
 
-**Last Updated**: Sep 27, 2026 (Wave 158+)
+**Last Updated**: Dec 2, 2026 (biomeGate returned — RTX 3090 only; see BIOMEGATE_RETURN_REENMESH_DEC2_2026.md)
 **Location**: House 1 (Lansing MI area) + House 2 + Cloud + Remote
 **Architecture Families**: 8 compile targets (x86_64-linux, x86_64-windows, aarch64-linux, aarch64-darwin, aarch64-ios, armv7-android, riscv64gc-linux, wasm32) + SteamOS (x86_64 + aarch64)
 **Total Investment**: ~$17,000
@@ -77,18 +77,18 @@ RVA23 is the inflection where software can finally *assume* vectors exist and op
 | **Role** | Strongest single GPU in mesh. Gaming primary, compute secondary. |
 | **Status** | 🔄 ENROLLING |
 
-#### biomeGate — Semi-Mobile HPC / HBM2 Test Bench
+#### biomeGate — Semi-Mobile Ampere Compute (returned Dec 2, 2026)
 | Component | Specification |
 |-----------|---------------|
 | **CPU** | AMD Threadripper 3970X (32C/64T) |
-| **Display GPU** | NVIDIA RTX 5060 (8 GB GDDR7) |
-| **Work GPUs** | 2× Titan V (12 GB HBM2 ea), 2× MI50 (16 GB HBM2 ea) |
-| **NPU** | BrainChip Akida AKD1000 (from strandGate) |
-| **RAM** | 256 GB DDR4 |
-| **Storage** | 5 TB NVMe |
-| **OS** | Pop!_OS |
-| **Role** | HBM2 sovereign compiler dev (coralReef sm_70 + gfx906). hotSpring team home. |
-| **Status** | ⏸️ OFFLINE — power on needed |
+| **GPU** | **1× NVIDIA RTX 3090** (GA102, 24 GB GDDR6X, SM86) @ `0000:49:00.0` |
+| **Prior GPUs** | Titan V / MI50 / K80 / 5060 — retired after GPU-swap lockup (Aug–Nov offline) |
+| **RAM** | 125+ GiB visible (was 256 GB DDR4 profile) |
+| **Storage** | ZFS root (`rpool`, ~850G free observed) |
+| **OS** | Ubuntu (hostname `biomegate`) |
+| **LAN** | `192.168.4.113/22` (wlo2) + `192.168.47.99/24` (enp67s0) |
+| **Role** | Ampere mesh compute / toadStool–coralReef–barraCuda Node Atomic. Re-enrolling. |
+| **Status** | 🔄 ONLINE (returned Dec 2) — see `handoffs/BIOMEGATE_RETURN_REENMESH_DEC2_2026.md` |
 
 #### graftGate — Darwin Builder (Apple Silicon)
 | Component | Specification |
