@@ -4,7 +4,7 @@
 ecosystem — their roles, ownership boundaries, interaction contracts, and the
 co-evolution loop that drives ecosystem progress.
 
-**Last Updated:** May 12, 2026 (Added fossilRecord as ecosystem memory layer)
+**Last Updated:** 2 December 2026. The three layers below still hold. The living repo placement is [REPO_FAMILY_TREE.md](REPO_FAMILY_TREE.md), not the May examples in the garden row. `esotericWebb`, `blueFish`, `helixVision`, and `initioChem` were ingested into their parents. `sporeGarden` is the growth bench (`footPrint`, `tideGlass`, `kenshi.reborn`). `protoKarya` is the later evolution and deployment line. Code volume over this day is in [../operations/CODE_INVENTORY.md](../operations/CODE_INVENTORY.md).
 
 ---
 

@@ -133,3 +133,28 @@ What stayed, on purpose:
 - Package `__init__.py` files. An empty init is not a duplicate.
 
 The nucleus for the next wave is the spring Python that already has a Rust twin, starting with the FAO-56 path in airSpring, then `cellMembrane` `scan_sweep_sort.py`. Do not count another HTML deletion as a port.
+
+## Evolution, 2 December 2026
+
+Same rules as the morning census: living checkouts, `ingested/` and build directories out, footPrint TypeScript left out of the non-Rust base. A generated Zola `public/` was built and then removed; it is gitignored and is not in these lines.
+
+| Kind | Morning lines | After the nucleus | Change |
+|------|-------------:|------------------:|-------:|
+| `.rs` | 5,482,666 | 5,450,752 | −31,914 |
+| `.py` | 318,506 | 248,084 | −70,422 |
+| `.js` | 186,696 | 183,492 | −3,204 |
+| `.html` | 445,799 | 313,272 | −132,527 |
+| `.css` | 13,053 | 11,316 | −1,737 |
+| non-Rust base | 962,369 | 757,266 | −21.31% |
+
+The Rust drop is the second pass on the copied nests. 24 files, 15,957 lines, sat in both `ecoPrimals/hud/site/public/sporeprint/commons/` and `protoKarya/sporePrint/static/commons/` at the same path the spring already owns. The byte-identical HUD copies and the stale sporePrint copies are gone. 31 Rust files in each commons tree have no spring path. Those stayed.
+
+footPrint is still TypeScript: 167 files, 26,562 lines.
+
+What the second pass did not retire:
+
+- FAO-56. `daily_et0` locks Example 18 (Uccle, 3.88 mm/day) at a tolerance of 0.25. The paper check in `control/fao56/benchmark_fao56.json` is 0.10. Examples 17 (Bangkok, monthly, soil heat flux 0.14) and 20 (Lyon, missing data) are not `daily_et0`. The Python baseline still runs all three, and `scripts/cross_validate.py` still imports it. The forge clone cannot compile airSpring: the workspace looks for `primals/toadStool`, which is not how this tree is laid out.
+- `protoKarya/cellMembrane/deploy/golgi/scripts/scan_sweep_sort.py` has no Rust twin.
+- Living HUD JavaScript under `site/public/js`.
+
+The layer model is unchanged. Primals provide, springs prove, gardens are what a person uses, the fossil record is how we got here. The May garden names `esotericWebb`, `blueFish`, `helixVision`, and `initioChem` now live inside their parents. The placement to clone is `foundations/REPO_FAMILY_TREE.md`. `sporeGarden` is the growth bench. `protoKarya` is the later line.
