@@ -28,6 +28,17 @@
 | `gaia-ide.html` | bounce → `/ide.html` |
 | lithosphere + @HOME law JSON | `static/js` + `static/data/reality` |
 
+## Cut 3 (same day)
+
+| Move | Into |
+|------|------|
+| 36 Gaia interaction faces (deck, ouroboros, mercator, tuebor*, …) | Earth public |
+| 13 held misc play faces (museum, cards, dungeon, …) | Earth public |
+| Modern shells: paintings, atlas-geodesic, signal-atomic, encounter | living_shells ports |
+| phi-nest, thymus-self + unify/corpus/litho CSS | static |
+| resume/thesis/nestgate/forge | **visit bounces** (other mouths) |
+| Index hub expanded | primary + instruments |
+
 ## Still open
 
 1. Gate reload / golgi pull so WAN free-float serves this cut.
