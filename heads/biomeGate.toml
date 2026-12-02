@@ -72,8 +72,11 @@ venous = "northGate .147 (operator/capillary) — investigation + Polaris IDE"
 heart_valve = "Tower Atomic (beardog/songbird/skunkbat/swarmvine)"
 northGate_measured = "UP .147 — :11434 :21118 :31415"
 hud_measured = "hud.primals.eco pulse petaltongue=live bpm=72"
-systemd = "biomeGate-petaltongue-heart.service enabled"
-compute_socket = "barraCuda not yet IPC-served — cpu_fallback on /api/compute/status"
+systemd_face = "biomeGate-petaltongue-heart.service enabled"
+systemd_math = "biomeGate-barracuda-math.service enabled — RTX 3090 Vulkan"
+compute_available = true
+compute_proof = 'POST /api/compute/stat op=summary → gpu_accelerated=true result=3.0'
+math_sock = "/run/user/1000/biomeos/math.sock -> math-biomeGate.sock"
 
 [handoffs]
 return = "handoffs/BIOMEGATE_RETURN_REENMESH_DEC2_2026.md"

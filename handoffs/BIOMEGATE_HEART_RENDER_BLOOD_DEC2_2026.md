@@ -95,11 +95,21 @@ Public face already pulses without us online; we thicken the blood (real compute
 
 **VPS face drink path:** Caddy on HUD host should `reverse_proxy` petalTongue `:8090` (already the Wave 195 pattern). Point that upstream at **`192.168.4.113:8090`** when eastGate/VPS membrane is ready — we are pumping now.
 
-**Honest gap:** `/api/compute/status` → `compute_available: false` (barraCuda not IPC-served yet). Face + WASM blood are live; GPU math socket is the next beat.
+## Gap CLOSED — math blood (Dec 2, 16:39 EST)
+
+| Check | Result |
+|-------|--------|
+| `biomeGate-barracuda-math.service` | active — RTX 3090 Vulkan |
+| sockets | `math.sock` → `math-biomeGate.sock`; `barracuda.sock` symlink |
+| `/api/compute/status` | **`compute_available: true`** |
+| `POST /api/compute/stat` `{op:summary,params:{data:[1..5]}}` | **`gpu_accelerated: true`, `result: 3.0`** |
+| `barracuda client device.list` | NVIDIA GeForce RTX 3090 / Vulkan / 580.196.07 |
+
+Note: status JSON still prints `"cpu_fallback": true` — that field is **hardcoded** in petalTongue's `compute_status_handler` (not a live probe). Real signal is `compute_available` + per-op `gpu_accelerated`.
 
 ## Next arterial beats
 
-1. Run barraCuda (and optionally toadStool) as IPC so `/api/compute/*` leaves cpu_fallback.  
-2. eastGate/VPS: Caddy upstream → `192.168.4.113:8090` for live heart.  
+1. eastGate/VPS: Caddy upstream → `192.168.4.113:8090` for live heart.  
+2. Optional: start `beardog` security sock so BTSP leaves degraded mode.  
 3. Drink `heart-pull` when eastGate `.244` is up; northGate venous via wateringHole.  
 4. Forgejo SSH — push these handoffs when key returns.
