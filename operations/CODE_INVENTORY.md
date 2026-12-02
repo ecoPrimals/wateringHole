@@ -158,3 +158,17 @@ What the second pass did not retire:
 - Living HUD JavaScript under `site/public/js`.
 
 The layer model is unchanged. Primals provide, springs prove, gardens are what a person uses, the fossil record is how we got here. The May garden names `esotericWebb`, `blueFish`, `helixVision`, and `initioChem` now live inside their parents. The placement to clone is `foundations/REPO_FAMILY_TREE.md`. `sporeGarden` is the growth bench. `protoKarya` is the later line.
+
+## CSS and HTML, the next redox
+
+These two are the target, and they go into Rust through petalTongue. `publicRecord` HTML is the evidence shelf and stays. footPrint CSS stays with its TypeScript.
+
+| Repo | HTML lines | CSS lines |
+|------|----------:|----------:|
+| `defendDetroit/publicRecord` | 97,285 | 1,351 |
+| `protoKarya/Gaia` | 87,345 | 2,218 |
+| `ecoPrimals/hud` | 86,879 | 2,091 |
+| `ecoPrimals/wateringHole` | 14,804 | 1,570 |
+| `ecoPrimals/nestgate.io` | 9,330 | 74 |
+
+nestgate.io is the face we start with. It is the GitHub Pages hoist of the gate: one 74-line sheet, `static/css/senses-redox.css`, and six short pages (`index`, `senses`, `signal`, `atlas`, `tube`, `paintings`) around the same header. The long pages under `static/` are the body, `signal.html` the longest at 1,714 lines. petalTongue already builds a static site and inlines CSS. `SiteLayout::nestgate()` now inlines that tube sheet, so the chrome has one owner. The file on the Pages site remains so the live face still loads. The next cut is those six short pages, emitted by that layout, then the Gaia and HUD sheets that share the same class names.
