@@ -199,3 +199,15 @@ The HUD sporeprint path still held 249 files after the nucleus (26.8 MB): common
 `tuebor-flat`, `clutch-flat`, and `lansing-flat` left the wateringHole desk (about 24.6 MB of Zola exports). The living case shelves are defendDetroit/tuebor and amicusContra. `foundations/FLAT_SITES.md` names them. Gaia kept a lean `wateringHole/` with those three flats, `vault/`, and a README pointing at ecoPrimals/wateringHole. Search indexes and atom feeds were stripped from the Gaia flats. Nested desk copy: 2,287 files removed from Gaia.
 
 `bingo-klein.json` is pack 1: 1,852,860 → 1,326,339 bytes.
+
+## Keep pushing, 2 December 2026
+
+`compute-sharing` had `loamspine` and `skunkbat` blobs in the desk (7.6 MB). Gone. Checksums stay; binaries ship from the depot.
+
+HUD `feed.xml` had 3,727 items (2.26 MB). It now keeps the newest 100 (63 KB). `site/public/api/graph.json` is pack 1: 518,168 → 317,595.
+
+Gaia nested `hud/` is gone. Eastgate-only faces moved to `eastgate-hud-live.html` and `static/js/eastgate/`. The living HUD is ecoPrimals/hud.
+
+`defendDetroit/detroit` is a pointer at publicRecord. Duplicate JS left; `network-graph-layout.js` moved into publicRecord.
+
+Exact copies removed: Gaia/sporePrint suncloud page, Gaia pixel-tour-server nests, Gaia phase1 membrane-lens, three plumed archive copies of `FES_from_Reweighting.py` (reference stays).
