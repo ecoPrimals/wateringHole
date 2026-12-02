@@ -228,4 +228,4 @@ Size law (also in the taxonomy): **100 to 1000 lines**. Over 1000, even for `.md
 
 ## FORGE face on nestgate.io
 
-Org layers, type length, and the three mirrors (local, GitHub, Willis) are live at `https://nestgate.io/forge`. Canon: `foundations/REPO_FAMILY_TREE.md`, `foundations/FORGE_MIRRORS.md`. petalTongue emits the forge face with the tube pages. GitHub living repos for the six orgs match local (48). Willis stays another agent's forge.
+Org layers, type length, and the three mirrors are live on **Pages**: `https://ecoprimals.github.io/nestgate.io/forge/`. `nestgate.io/forge` is still Gaia/Cloudflare corona paint (dual home, same class as sporePrint). Canon: `foundations/REPO_FAMILY_TREE.md`, `foundations/FORGE_MIRRORS.md`. petalTongue emits the forge face. GitHub living repos match local (48). Willis stays another agent's forge.

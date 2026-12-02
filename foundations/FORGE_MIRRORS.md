@@ -39,3 +39,11 @@ Living repos on GitHub for those six orgs match the local living folders one-for
 ## Willis
 
 Willis belongs to another agent. This desk mirrors local ↔ GitHub. Do not pretend a push here updated Willis. Handoffs that name Willis go through wateringHole; they do not rewrite that forge from here.
+
+## nestgate.io face
+
+The FORGE taxonomy page is served from GitHub Pages:
+
+**https://ecoprimals.github.io/nestgate.io/forge/**
+
+The custom hostname `nestgate.io` is Cloudflare → Gaia paint (corona HUD). A request to `nestgate.io/forge` does not load this file. Do not add a Pages CNAME for nestgate.io that loops through that proxy. When the gate origin runs the unpainted Pages tree, the same path can land on this face.

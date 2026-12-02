@@ -2,7 +2,7 @@
 
 **Purpose:** The org and repo placement another team clones in order to work beside this one.
 **Date:** 2 December 2026
-**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model and the file-type law. Living files are Rust, rustScript, and Markdown. This file is where the layers sit as git repos. The three mirrors are [FORGE_MIRRORS.md](FORGE_MIRRORS.md). The live face is [https://nestgate.io/forge](https://nestgate.io/forge).
+**Sibling:** `PRIMAL_SPRING_GARDEN_TAXONOMY.md` is the layer model and the file-type law. Living files are Rust, rustScript, and Markdown. This file is where the layers sit as git repos. The three mirrors are [FORGE_MIRRORS.md](FORGE_MIRRORS.md). The live unpainted face is [https://ecoprimals.github.io/nestgate.io/forge/](https://ecoprimals.github.io/nestgate.io/forge/). `nestgate.io/forge` is still the Gaia/Cloudflare corona paint — same dual-home pattern as sporePrint.
 
 Pull this repo first. The tree below is the setup.
 
