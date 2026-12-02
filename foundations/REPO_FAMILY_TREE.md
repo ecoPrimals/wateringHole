@@ -10,10 +10,10 @@ Pull this repo first. The tree below is the setup.
 FORGE/
   ecoPrimals/            one primal, one repo, plus the shared desk
   syntheticChemistry/    one spring, one repo
-  protoKarya/            the first cell: organism, GIS, deploy, the Kenshi child
+  protoKarya/            later-term evolution and the deploy machinery
   defendDetroit/         the Detroit record
   amicusContra/          the case shelf
-  sporeGarden/           org profile only
+  sporeGarden/           the growth bench: living products still being built
   ecoPrimal/             personal forks only. ludoSpring here is a fossil
 ```
 
@@ -31,10 +31,12 @@ Then clone the living repos in the lists below into `FORGE/<org>/<repo>`. Do not
 
 ```
 syntheticChemistry/ludoSpring
-        └── protoKarya/kenshi.reborn
+        └── sporeGarden/kenshi.reborn
 ```
 
-`syntheticChemistry/ludoSpring` is the parent. The local Kenshi history is 96 commits and opens at the ludoSpring inception. `protoKarya/kenshi.reborn` is the child name on GitHub. That GitHub repo is public and still empty. The 96 commits have not been published. Clone the parent for the science. Do not treat the empty child as the desk.
+`syntheticChemistry/ludoSpring` is the parent. The local Kenshi history is 96 commits and opens at the ludoSpring inception. `sporeGarden/kenshi.reborn` is the child name on GitHub. That GitHub repo is public and still empty. The 96 commits have not been published. Clone the parent for the science. Do not treat the empty child as the desk.
+
+sporeGarden is where a product grows. protoKarya is where a product has settled into later evolution and deployment. A spring stays in syntheticChemistry. A primal stays in ecoPrimals.
 
 `ecoPrimal/ludoSpring` is a fossil as of 2 December 2026. Its catalog now lives in the parent as `play/` and `blender/`. Do not reopen it as a second ludoSpring.
 
@@ -45,16 +47,14 @@ syntheticChemistry/ludoSpring
 | Repo | What it is |
 |------|------------|
 | `Gaia` | The organism |
-| `footPrint` | GIS. Live at footprint.primals.eco |
 | `amoeba` | The RustDesk gift |
 | `cellMembrane` | Deploy layer. Also holds the ingested deploy bodies |
 | `sporePrint` | The public science site. Also holds the card catalog |
 | `sourDough` | Shared crates |
 | `metalForge` | Bare metal |
-| `tideGlass` | Field GPS |
+| `coralForge` | Structure prediction. Moved here from syntheticChemistry. The repo is a shell; the related product body is `helixVision` inside `wetSpring` |
+| `rustChip` | Neuromorphic computing. Moved here from syntheticChemistry. This one is a fork |
 | `.github` | Org profile |
-
-`kenshi.reborn` is the child named above. The GitHub repo is empty.
 
 ### Already inside a parent
 
@@ -109,8 +109,9 @@ One repo per primal, plus the desk the teams share.
 | `bingoCube` | Entropy |
 | `swarmVine` | Gossip |
 | `nestgate.io` | The gate face on GitHub Pages |
-| `ecoPrimals.github.io` | The public organism page |
 | `.github` | Org profile |
+
+`ecoPrimals.github.io` is archived. It was a pages mirror. The bounce already lives in `protoKarya/Gaia` at `pages-bounce/`.
 
 `Gaia`, `bearDog`, `songBird`, and `hud` are the large clones.
 
@@ -130,10 +131,8 @@ One repo per spring.
 | `groundSpring` | Measurement and geochemistry |
 | `airSpring` | Precision agriculture |
 | `primalSpring` | Composition patterns across springs |
-| `coralForge` | Structure prediction. The repo is a shell; the related product body is `helixVision` inside `wetSpring` |
 | `benchScale` | VM orchestration |
 | `agentReagents` | VM image builder |
-| `rustChip` | Neuromorphic computing. This one is a fork |
 | `ionChannel` | Cross-spring data flow |
 | `.github` | Org profile |
 
@@ -144,8 +143,8 @@ One repo per spring.
 | Org | Clone | Leave |
 |-----|-------|-------|
 | `defendDetroit` | `publicRecord`, `tuebor`, `detroit` | `tuebor` holds the old `tuebor-local` scan scripts in `archive/` |
-| `amicusContra` | `mi7-brief`, `bluegate-tenancy`, `clutch`, `lansing`, `guerillaGorilla`, `lansingPride` | `tuebor-local`, `defendDetroit`, `talos`, `scyBorg`, `poison-pill`, and `briefs` are archived. The Detroit record is the `defendDetroit` org |
-| `sporeGarden` | `.github` only | The products that used to be described as sporeGarden are the ingested bodies above |
+| `amicusContra` | `mi7-brief`, `bluegate-tenancy`, `guerillaGorilla`, `lansingPride` | `lansing` is inside `lansingPride/lansing`. `clutch` is inside `guerillaGorilla/clutch`. Both old repos are archived. So are `tuebor-local`, `defendDetroit`, `talos`, `scyBorg`, `poison-pill`, and `briefs` |
+| `sporeGarden` | `footPrint`, `tideGlass`, `kenshi.reborn` | Growth bench. `footPrint` is the live GIS and still research. `tideGlass` is the drug-repurposing package. `kenshi.reborn` is the empty child of `ludoSpring` |
 | `ecoPrimal` | nothing for setup | `ludoSpring` is archived. `TormentNexus` and `brainchip_devhub` are forks. `ecoPrimal` is the profile README |
 
 ---
@@ -156,8 +155,8 @@ One repo per spring.
 2. Make `FORGE/` and one directory per org.
 3. Clone the living repos into `FORGE/<org>/<repo>`.
 4. Read an ingested body from the parent. The extra protoKarya repo is archived.
-5. For the Kenshi line, clone `syntheticChemistry/ludoSpring`. The catalog is `play/`. The child repo `protoKarya/kenshi.reborn` is the name, and the history is not on GitHub yet.
+5. For the Kenshi line, clone `syntheticChemistry/ludoSpring`. The catalog is `play/`. The child repo is `sporeGarden/kenshi.reborn`, and the history is not on GitHub yet.
 6. Do not clone an archived fossil. `ecoPrimal/ludoSpring` is one of them.
 7. `protoKarya/seaFloor` is the one held repo that is still open, because it is the only copy of that map.
 
-The May 2026 membrane list (`operations/REPO_MEMBRANE_BOUNDARY.md`) still places gardens in a sporeGarden org. That placement is older than this tree. This file is the placement to clone.
+The May 2026 membrane list (`operations/REPO_MEMBRANE_BOUNDARY.md`) names an older set of gardens. This file is the placement to clone. sporeGarden is the growth bench again. protoKarya is the later line.
