@@ -49,3 +49,13 @@
 
 **Modern HUD** = free-float UI where humans and agents interact (sort, paint, sense, desk).  
 **Not** science catalog. **Not** tube MCP corona. Those are other mouths.
+
+## Cut 4
+
+| Move | Into |
+|------|------|
+| anderson, commons, record, wiki, lion-den, ltee, gaia, … | Earth |
+| detroit/polaris | visit bounces |
+| regime.js, one.js, house.js | classic senses deps |
+| squirrel wake check | 0.656 observing |
+
