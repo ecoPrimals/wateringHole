@@ -154,7 +154,7 @@ footPrint is still TypeScript: 167 files, 26,562 lines.
 What the second pass did not retire:
 
 - FAO-56. `daily_et0` locks Example 18 (Uccle, 3.88 mm/day) at a tolerance of 0.25. The paper check in `control/fao56/benchmark_fao56.json` is 0.10. Examples 17 (Bangkok, monthly, soil heat flux 0.14) and 20 (Lyon, missing data) are not `daily_et0`. The Python baseline still runs all three, and `scripts/cross_validate.py` still imports it. The airSpring workspace path is `ecoPrimals/toadStool`. `gardens/` was the old folder name for what is now an org. A crate path is `FORGE/<org>/<repo>`.
-- `protoKarya/cellMembrane/deploy/golgi/scripts/scan_sweep_sort.py` has no Rust twin.
+- `protoKarya/cellMembrane/deploy/golgi/scripts/scan_sweep_sort.py` is still the runner. The fleet ladder is now `cellmembrane_types::classify_fleet`. Eighteen branches, the ten-mark score, and the clean-response table are locked by `fleet::sort` tests. `blame_ratio` is not a mark. The Python still reads the antibody file and writes `fleet-sort.json`.
 - Living HUD JavaScript under `site/public/js`.
 
 The layer model is unchanged. Primals provide, springs prove, gardens are what a person uses, the fossil record is how we got here. The May garden names `esotericWebb`, `blueFish`, `helixVision`, and `initioChem` now live inside their parents. The placement to clone is `foundations/REPO_FAMILY_TREE.md`. `sporeGarden` is the growth bench. `protoKarya` is the later line.
