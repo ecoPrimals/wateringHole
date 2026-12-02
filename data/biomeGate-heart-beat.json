@@ -1,0 +1,42 @@
+{
+  "ts": "2026-12-02T21:38:08.466507Z",
+  "gate": "biomeGate",
+  "role": "heart",
+  "membrane": "tower-atomic",
+  "wireguard": "deprecated",
+  "arterial": {
+    "primal": "petalTongue",
+    "version": "1.7.0",
+    "bind": "0.0.0.0:8090",
+    "lan": "http://192.168.4.113:8090",
+    "health": "http://192.168.4.113:8090/health",
+    "hud_docroot": "gardens/hud/site/public",
+    "wasm": "http://192.168.4.113:8090/wasm/petal_tongue_wasm_bg.wasm",
+    "ipc_sock": "/run/user/1000/biomeos/petaltongue-biomeGate.sock",
+    "family_id": "biomeGate"
+  },
+  "node": {
+    "gpu": "RTX 3090 GA102 SM86",
+    "bins": [
+      "beardog",
+      "songbird",
+      "skunkbat",
+      "swarmvine",
+      "toadstool",
+      "coralreef",
+      "barracuda",
+      "petaltongue"
+    ]
+  },
+  "venous": {
+    "northGate": "192.168.4.147",
+    "hud_vps": "https://hud.primals.eco"
+  },
+  "measured": {
+    "health_http": 200,
+    "lan_health_http": 200,
+    "hud_index_http": 200,
+    "wasm_http": 200
+  },
+  "note": "Heart pumping: petalTongue serves HUD static+API on :8090 for VPS/Caddy reverse_proxy convention"
+}

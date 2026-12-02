@@ -60,14 +60,20 @@ swarmVine = "4722dd8"
 forgejo_ssh = "Permission denied (publickey); no biomegate Forgejo user"
 wave_toml = "self-reporting enrolling via this head"
 empty_forgejo_mirrors = ["plasmidBin", "whitePaper", "fossilRecord"]
-petalTongue_bin = "not yet installed — next arterial beat for HUD render blood"
+petalTongue_bin = "installed ~/.local/bin/petaltongue 1.7.0; systemd heart ACTIVE"
 
 [circulation]
-arterial = "Node Atomic (3090) → petalTongue → hud.primals.eco VPS"
+arterial = "petalTongue web 0.0.0.0:8090 serving gardens/hud/site/public + /ws + IPC"
+arterial_url = "http://192.168.4.113:8090"
+arterial_health = "http://192.168.4.113:8090/health → 200"
+arterial_wasm = "http://192.168.4.113:8090/wasm/petal_tongue_wasm_bg.wasm (885533 B)"
+arterial_beat = "data/biomeGate-heart-beat.json"
 venous = "northGate .147 (operator/capillary) — investigation + Polaris IDE"
 heart_valve = "Tower Atomic (beardog/songbird/skunkbat/swarmvine)"
 northGate_measured = "UP .147 — :11434 :21118 :31415"
 hud_measured = "hud.primals.eco pulse petaltongue=live bpm=72"
+systemd = "biomeGate-petaltongue-heart.service enabled"
+compute_socket = "barraCuda not yet IPC-served — cpu_fallback on /api/compute/status"
 
 [handoffs]
 return = "handoffs/BIOMEGATE_RETURN_REENMESH_DEC2_2026.md"
