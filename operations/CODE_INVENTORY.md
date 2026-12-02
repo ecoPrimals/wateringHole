@@ -191,3 +191,11 @@ The taxonomy now names the destination. Living files are `.rs`, rustScript, and 
 `rhizo_crypt_core::expand_pack` is the law. The two page readers (`squirrel.js`, `investigation-game.js`) expand before they count. `site/public/search_index.en.js` is a Zola build under a gitignored `public/` and was not in the repo.
 
 sporePrint markdown and whitePaper markdown share no hash. sporePrint has no internal copy. whitePaper had 74 letters filed twice (the contact folder and again under `briefs/`, `correspondence/`, or `whitePaper_RootPulse/`). The second path is a one-line pointer at the letter that stays. That shelf is 606,254 bytes smaller. The essays that exist once stayed. They are already markdown.
+
+## More redox, 2 December 2026
+
+The HUD sporeprint path still held 249 files after the nucleus (26.8 MB): commons nests, atom.xml, wasm. Only the pointer `site/public/sporeprint/index.html` remains. `sporeprint-main.css` matched `main.css` and was unused; it is gone.
+
+`tuebor-flat`, `clutch-flat`, and `lansing-flat` left the wateringHole desk (about 24.6 MB of Zola exports). The living case shelves are defendDetroit/tuebor and amicusContra. `foundations/FLAT_SITES.md` names them. Gaia kept a lean `wateringHole/` with those three flats, `vault/`, and a README pointing at ecoPrimals/wateringHole. Search indexes and atom feeds were stripped from the Gaia flats. Nested desk copy: 2,287 files removed from Gaia.
+
+`bingo-klein.json` is pack 1: 1,852,860 → 1,326,339 bytes.
