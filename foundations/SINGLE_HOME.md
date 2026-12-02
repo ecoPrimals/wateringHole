@@ -21,6 +21,8 @@ Leaving the house to visit somewhere else is not dual home. Dual home is claimin
 
 **Gate learned (this desk):** `protoKarya/Gaia/runtime/dromedary.toml` redirects brand hostnames to those faces. Willis / CF must deploy that (or equivalent) so visits stop lying. See `handoffs/SINGLE_HOME_REDOX_HANDOFF_2026-12-02.md`.
 
+**Faces orthogonal:** one job per mouth — [FACE_ORTHOGONAL.md](FACE_ORTHOGONAL.md). sporePrint = science, kevin = ME, HUD = Earth, nestgate = tube.
+
 Willis remains another agent's forge mirror, not a second content origin for these sites.
 
 ## Not dual home

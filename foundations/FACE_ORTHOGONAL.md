@@ -1,0 +1,32 @@
+# Face orthogonal
+
+**Date:** 2 December 2026  
+**Sibling:** [SINGLE_HOME.md](SINGLE_HOME.md) — one origin per site. This file is one **job** per face.
+
+The Gaia team stacked mouths on one canvas. Superimposed. Busy. Full. That ends here.
+
+## Four mouths
+
+| Face | Host (visit until DNS tells truth) | Home / origin | One job |
+|------|-------------------------------------|---------------|---------|
+| **ME** | `kevin.primals.eco` | Gaia `static/resume.html` (until its own desk) | Who Kevin is. Hire door. Ethics. Not science docs. Not the tube. |
+| **Science** | `sporeprint.primals.eco` → Pages | `protoKarya/sporePrint` · https://protokarya.github.io/sporePrint/ | Reproduced science. Primals/springs catalog. Lab. Not biography. Not GIS. |
+| **Earth** | `hud.primals.eco` | Gaia HUD / `ecoPrimals/hud` instruments | Living senses, GIS, pulse, mesh body. Not the thesis. Not the résumé. |
+| **Tube** | `nestgate.io` → Pages | `ecoPrimals/nestgate.io` · https://ecoprimals.github.io/nestgate.io/ | Klein membrane, MCP, FORGE taxonomy, agent door. Not sporePrint. Not Kevin. |
+
+Kevin already wrote the parity line: **sporePrint keeps science. kevin keeps ME. HUD keeps Earth. nestgate keeps the tube.**
+
+## Law
+
+1. **One job per face.** A section that does another face’s job is a visit link, not a second body.
+2. **Cards out, never nest.** Cross-face content is a named card or nav rail to the other home. Do not embed that body’s copy under this hostname.
+3. **No superimposed HUD.** Do not paint science, biography, and membrane into one corona. Corona/tube stays nestgate. GIS/senses stay HUD. Catalog stays sporePrint. ME stays kevin.
+4. **Investigation shelves are not a fifth mouth on HUD.** Detroit / tuebor / publicRecord are case faces. HUD may link; it does not host their landing.
+5. **Busy ≠ full.** Full means the face has its whole job. Busy means other jobs leaked in. Cut the leak.
+
+## Entry redox (this wave)
+
+- Nestgate index: tube nav only; outbound rail to ME / Science / Earth.
+- HUD (`primals.html`): Earth instruments only; outbound rail; investigation + science piles leave.
+- Kevin (`resume.html`): ME + outbound rail.
+- sporePrint: science hero; outbound rail; case noise out of the first viewport.
