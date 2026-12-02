@@ -23,6 +23,7 @@ biomeGate returned after ~3.5 months offline with **RTX 3090 only**. Followed an
 | 3 Enrollment | ⏳ | WG pubkey generated; mesh IP not assigned; Forgejo user missing |
 | 4 RustDesk | ✅ | ID `1744569415`, relay `relay.primals.eco:21116`, service up |
 | Ampere smoke | ✅ | `cargo check -p toadstool-cylinder`; nvidia-smi 3090 / SM 8.6 |
+| Node Atomic build | ✅ | coralreef + toadstool release installed; barraCuda lock conflict fixed then built |
 
 ### Tower binaries (release)
 
@@ -32,6 +33,9 @@ biomeGate returned after ~3.5 months offline with **RTX 3090 only**. Followed an
 | songbird | 25.3 MB | `--help` UniBin OK |
 | skunkbat | 3.5 MB | `health` runs (lineage_id unset → Unhealthy expected) |
 | swarmvine | 2.7 MB | `0.1.0` |
+| coralreef | 8.0 MB | release OK |
+| toadstool | 13.3 MB | release OK |
+| barracuda | 5.5 MB | release OK after Cargo.lock conflict repair |
 
 ### Cascade census
 

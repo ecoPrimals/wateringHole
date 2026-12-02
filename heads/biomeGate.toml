@@ -33,6 +33,11 @@ skunkbat = "installed ~/.local/bin; health runs"
 swarmvine = "installed ~/.local/bin 0.1.0"
 depot = "klein-face — source build used"
 
+[node]
+coralreef = "installed ~/.local/bin (release 8.0MB)"
+toadstool = "installed ~/.local/bin (release 13.3MB)"
+barracuda = "installed ~/.local/bin (release 5.5MB); Cargo.lock conflict markers repaired"
+
 [workspace]
 gate_file = "biomeGate"
 repos_with_git = 46
