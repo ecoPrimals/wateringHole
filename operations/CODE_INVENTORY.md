@@ -106,3 +106,30 @@ Other long files that are one body:
 4. Python on `hud`, `Gaia`, and `sporePrint`. The one long script is `cellMembrane` `scan_sweep_sort.py`.
 5. HTML on `hud`, then the twin pages in Gaia. CSS does not need a wave.
 6. `sporeGarden` is 8,744 rust lines. The growth bench is not where the mass is.
+
+## Nucleus, 2 December 2026
+
+The order after this census was to evolve non-Rust into Rust, using the primals, and to nucleate on a 20% reduction. `sporeGarden/footPrint` stays TypeScript. That is rustScript. It was not touched.
+
+Exact copies of one another were only 74,882 lines, 7.78% of the non-Rust base. The rest of the cut is shed skin: a rendered library the HUD was carrying, and Python the springs had already replaced.
+
+Non-Rust base, outside footPrint, skipping `ingested/` and build dirs: 962,369 lines in 3,645 files (`.py`, `.js`, `.mjs`, `.css`, `.html`).
+
+| What left | Lines | Why it was safe |
+|-----------|------:|-----------------|
+| `ecoPrimals/hud/site/public/sporeprint/` HTML, Python, JS, CSS | 175,466 | A digested copy. Articles live in `protoKarya/sporePrint` content. A one-page pointer remains. Rust files in that tree were left. |
+| `protoKarya/sporePrint/static/commons/` Python that already exists at the same path under `syntheticChemistry/` | 29,648 | 96 scripts. The spring copy is the one that evolves, next to the barracuda Rust. 22 commons scripts with no spring home stayed. |
+
+Removed 821 files, 205,114 lines. That is 21.31% of the base. The pointer page that replaced the mirror is a handful of lines and is not in that count.
+
+What stayed, on purpose:
+
+- footPrint TypeScript.
+- Spring `control/` Python. That is the paper baseline. `airSpring` `control/fao56/penman_monteith.py` is the FAO-56 check, and `cross_validate.py` still imports it. The Rust twin is `barracuda/src/eco/evapotranspiration/penman_monteith.rs`. Retire a baseline only after the Rust tests cover the paper checks.
+- Living HUD JS under `ecoPrimals/hud/site/public/js` (314 files, 138,988 lines). `gaia-globe-core.js` is behavior, not a mirror.
+- Unique pages in `protoKarya/Gaia/hud`. Only 8 of those files matched the hud repo byte for byte. The other 21 are their own pages.
+- `publicRecord` evidence HTML.
+- Per-site CSS and JS that happen to share bytes with another site. Each site serves its own path.
+- Package `__init__.py` files. An empty init is not a duplicate.
+
+The nucleus for the next wave is the spring Python that already has a Rust twin, starting with the FAO-56 path in airSpring, then `cellMembrane` `scan_sweep_sort.py`. Do not count another HTML deletion as a port.

@@ -402,7 +402,7 @@ Evolve with infrastructure — deployment, ownership, gate operations.
 | `REPO_MEMBRANE_BOUNDARY.md` | Inner/outer membrane repo classification |
 | `DISCOVERED_BY_STANDARD.md` | Discovery narrative standard |
 | `SPORE_OWNERSHIP_MATRIX.md` | Spore/gate ownership assignments |
-| `CODE_INVENTORY.md` | Rust, Python, HTML, and CSS by lines and volume, for the next redox wave |
+| `CODE_INVENTORY.md` | Rust, Python, HTML, and CSS by lines and volume. The 2 Dec nucleus cut 21.31% of non-Rust by retiring the HUD sporePrint mirror and the stale commons Python |
 
 ### `compositions/` — Composition Patterns (6 standards)
 
