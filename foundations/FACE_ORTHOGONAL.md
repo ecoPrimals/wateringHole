@@ -1,7 +1,8 @@
 # Face orthogonal
 
 **Date:** 2 December 2026  
-**Sibling:** [SINGLE_HOME.md](SINGLE_HOME.md) — one origin per site. This file is one **job** per face.
+**Sibling:** [SINGLE_HOME.md](SINGLE_HOME.md) — one origin per site. This file is one **job** per face.  
+**Mesh:** [DROMEDARY_MESH.md](DROMEDARY_MESH.md) — layer dromedaries co-mingle; mouths interact by route, not by nesting.
 
 The Gaia team stacked mouths on one canvas. Superimposed. Busy. Full. That ends here.
 
