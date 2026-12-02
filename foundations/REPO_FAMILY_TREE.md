@@ -53,7 +53,7 @@ sporeGarden is where a product grows. protoKarya is where a product has settled 
 | `sourDough` | Shared crates |
 | `metalForge` | Bare metal |
 | `coralForge` | Structure prediction. Moved here from syntheticChemistry. The repo is a shell; the related product body is `helixVision` inside `wetSpring` |
-| `rustChip` | Neuromorphic computing. Moved here from syntheticChemistry. This one is a fork |
+| `rustChip` | Neuromorphic fork. The silicon model is `ecoPrimals/toadStool` `akida-chip`. Driver modules that still match the primal load from there |
 | `.github` | Org profile |
 
 ### Already inside a parent
