@@ -87,7 +87,7 @@ sporeGarden is where a product grows. protoKarya is where a product has settled 
 | `sporePrint` | The public science site. Also holds the card catalog |
 | `sourDough` | Shared crates |
 | `metalForge` | Bare metal |
-| `coralForge` | Structure prediction. Moved here from syntheticChemistry. The repo is a shell; the related product body is `helixVision` inside `wetSpring` |
+| ~~`coralForge`~~ | **Archived 2 Dec 2026.** Was a seed shell. Body is `helixVision` inside `syntheticChemistry/wetSpring`. Do not clone. |
 | `rustChip` | Neuromorphic fork. The silicon model is `ecoPrimals/toadStool` `akida-chip`. Driver modules that still match the primal load from there |
 | `.github` | Org profile |
 
@@ -158,7 +158,7 @@ One repo per spring.
 
 | Repo | What it is |
 |------|------------|
-| `ludoSpring` | The one ludoSpring. Parent of `kenshi.reborn`. Holds `play/`, `blender/`, and `ingested/inkFish`, `ingested/esotericWebb`, `ingested/atlasHugged` |
+| `ludoSpring` | The one ludoSpring. Parent of `kenshi.reborn`. Holds `play/`, `blender/`, and `ingested/inkFish`, `ingested/esotericWebb`, `ingested/atlasHugged`. Engine/mods/desk live only in the child — see `CHILD_KENSHI.md` |
 | `hotSpring` | Computational physics. Holds `ingested/initioChem` |
 | `wetSpring` | Metagenomics and analytical chemistry. Holds `ingested/helixVision` and `ingested/blueFish` |
 | `neuralSpring` | ML primitives |
@@ -179,7 +179,7 @@ One repo per spring.
 |-----|-------|-------|
 | `defendDetroit` | `publicRecord`, `tuebor`, `detroit` | `tuebor` holds the old `tuebor-local` scan scripts in `archive/` |
 | `amicusContra` | `mi7-brief`, `bluegate-tenancy`, `guerillaGorilla`, `lansingPride` | `lansing` is inside `lansingPride/lansing`. `clutch` is inside `guerillaGorilla/clutch`. Both old repos are archived. So are `tuebor-local`, `defendDetroit`, `talos`, `scyBorg`, `poison-pill`, and `briefs` |
-| `sporeGarden` | `footPrint`, `tideGlass`, `kenshi.reborn` | Growth bench. `footPrint` is the live GIS and still research. `tideGlass` is the drug-repurposing package. `kenshi.reborn` is the published child of `ludoSpring` (96 commits) |
+| `sporeGarden` | `footPrint`, `tideGlass`, `kenshi.reborn` | Growth bench. `footPrint` is the live GIS and still research. `tideGlass` is the drug-repurposing package. `kenshi.reborn` is the published child of `ludoSpring` (engine desk; parent stays science-only) |
 | `ecoPrimal` | nothing for setup | `ludoSpring` is archived. `TormentNexus` and `brainchip_devhub` are forks. `ecoPrimal` is the profile README |
 
 ---

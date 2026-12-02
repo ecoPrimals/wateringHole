@@ -7,7 +7,13 @@
 
 A name belongs to one living repo. The older parent keeps the body. The copy is archived.
 
-Compared and kept apart, because they are not the same work: `nestGate` and `nestgate.io`, `coralReef` and `coralForge`, `lansing` and `lansingPride`. `protoKarya/kenshi.reborn` stays the empty child of `syntheticChemistry/ludoSpring`. `protoKarya/seaFloor` stays open. It is the only copy of that map.
+Compared and kept apart, because they are not the same work: `nestGate` and `nestgate.io`, `coralReef` and `coralForge` (shell now archived), `lansing` and `lansingPride`. Kenshi child published at `sporeGarden/kenshi.reborn` (parent `ludoSpring` no longer carries a second engine). `protoKarya/seaFloor` stays open. It is the only copy of that map.
+
+## DRY wave (same day, later)
+
+- Archived `protoKarya/coralForge` (seed-only shell; body = `wetSpring/ingested/helixVision`).
+- Cut Kenshi engine/mods/desk trees out of `syntheticChemistry/ludoSpring` tip; pointer `CHILD_KENSHI.md`.
+- Cut local `desktop-inbox/springs` clones that duplicated living or archived GitHub repos.
 
 ## ludoSpring
 
