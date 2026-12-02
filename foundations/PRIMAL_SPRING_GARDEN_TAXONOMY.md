@@ -4,7 +4,7 @@
 ecosystem — their roles, ownership boundaries, interaction contracts, and the
 co-evolution loop that drives ecosystem progress.
 
-**Last Updated:** 2 December 2026. Two axes. The file types are the redox. The layers are where a repo sits. Placement is [REPO_FAMILY_TREE.md](REPO_FAMILY_TREE.md). Volume is [../operations/CODE_INVENTORY.md](../operations/CODE_INVENTORY.md).
+**Last Updated:** 2 December 2026. Two axes. The file types are the redox. The layers are where a repo sits. Placement is [REPO_FAMILY_TREE.md](REPO_FAMILY_TREE.md). Volume is [../operations/CODE_INVENTORY.md](../operations/CODE_INVENTORY.md). One origin per site: [SINGLE_HOME.md](SINGLE_HOME.md) — visiting is not dual home; older wins history and learns from newer.
 
 ---
 

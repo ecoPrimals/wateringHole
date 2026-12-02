@@ -42,8 +42,6 @@ Willis belongs to another agent. This desk mirrors local ↔ GitHub. Do not pret
 
 ## nestgate.io face
 
-The FORGE taxonomy page is served from GitHub Pages:
+One home: **https://ecoprimals.github.io/nestgate.io/** (FORGE taxonomy at `/forge/`).
 
-**https://ecoprimals.github.io/nestgate.io/forge/**
-
-The custom hostname `nestgate.io` is Cloudflare → Gaia paint (corona HUD). A request to `nestgate.io/forge` does not load this file. Do not add a Pages CNAME for nestgate.io that loops through that proxy. When the gate origin runs the unpainted Pages tree, the same path can land on this face.
+The hostname `nestgate.io` is a visit that paints the corona. It is not a second origin. See [SINGLE_HOME.md](SINGLE_HOME.md).
