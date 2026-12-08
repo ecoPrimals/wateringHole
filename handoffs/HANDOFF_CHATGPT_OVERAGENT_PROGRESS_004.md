@@ -48,12 +48,34 @@ UUID5 review for authz scope: **pending Polaris NestGate codepath**.
 
 **Not done this session.** No happy-path claimed as lifecycle complete.
 
+## EXECUTE update (eastGate · same day)
+
+### Squirrel sovereign gate — landed
+
+| Fix | Behavior |
+| --- | --- |
+| `RequireLocal` hard fail | No silent fallback to cloud when no local match |
+| `RemoteInferenceAdapter::is_local` | UDS / loopback / RFC1918 / `*.lan` only — **OpenRouter ≠ local** |
+| Default policy | `SQUIRREL_SOVEREIGN_LOCAL_ONLY` / `SOVEREIGN_LOCAL_ONLY` default **on** → inject `RequireLocal` |
+| Opt-out | request `privacy_level: "any"` |
+| Error shape | `capability_unavailable: no eligible local provider…` |
+
+Unit evidence: 5/5 tests pass (`require_local_filters…`, `authorized_local_accepts…`, sovereign `from_request` cases).
+
+Fleet evidence: `data/fleet/sovereign-policy-evidence.json` — loopback OK · LAN `.248:11435` denied · Akida untouched.
+
+### Still open (honest)
+
+1. northGate `:11434` still timeout from east — HEART/Nest/Qdrant not verified live.
+2. Tombstone Qdrant `must: active=true` + Squirrel retrieval loop — **not done**.
+3. Ettin / GCB-10 — **not done**.
+4. Separate-gate LAN deny curl (spore→east) — spore has no `:11435`; east self-LAN deny stands.
+
 ## Remaining blockers
 
-1. northGate ollama not answering `:11434` from LAN (firewall / not bound / service down) — blocks team HEART + likely Nest/Qdrant collocation checks.
+1. northGate ollama not answering `:11434` from LAN — blocks team HEART + Nest/Qdrant checks.
 2. NestGate desk + Qdrant not on eastGate — Polaris owns P1 memory loop execution.
-3. Squirrel still *discovers* OpenRouter in toml — need authorized-provider gate on `ai.query` for sovereign mode (code change pending; inspect contracts first).
-4. Tombstone `must: active=true` not wired in retrieval.
+3. Tombstone `must: active=true` not wired in retrieval.
 
 ## Next eastGate moves (bounded)
 
