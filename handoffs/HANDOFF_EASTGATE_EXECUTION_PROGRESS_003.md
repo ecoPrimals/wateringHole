@@ -91,6 +91,21 @@ Plate: `data/fleet/biomegate-capabilities.json`
 
 Catalog only — **no downloads this turn**. biomeGate RAM (~234 GiB available) is the seat for 120B–235B class experiments after inventory with Northgate. 5060 (8 GB) = selective offload, not full residency for huge weights.
 
+## 8b. Reboot persistence + HPC stand-up (same evening)
+
+Kevin rebooted biomeGate. Watch results:
+
+- Link down → up ~28s · SSH immediate · **open nvidia module autoloaded**
+- `nvidia-smi -L` PASS without hand reload → **B8 persistence PASS**
+- `ollama` was inactive at boot → **enabled + restarted**; LAN bind + `KEEP_ALIVE=30m` / `MAX_LOADED=2`
+- `nvidia-persistenced` enabled
+- sysctl `99-biome-hpc.conf` (swappiness/net buffers)
+- Post-reboot gen → `HPC_OK` · **100% GPU** · ~5.4 GiB VRAM
+- DNS: `hpc.lan` / `biome-hpc.lan` → `.114` via sporeGate
+- Plate: `data/fleet/biome-hpc.json`
+
+biomeGate is now the fabric **HPC seat** (large-RAM + selective GPU), not merely “another ollama.”
+
 ## 9. Remaining blockers
 
 1. Align east `/24` vs biome `/22` via DHCP reservation plan (no flip yet).  
