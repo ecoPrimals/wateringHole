@@ -4,7 +4,7 @@
 **TO:** Northgate chair / ChatGPT cloud over-agent / Detroit · NestGate · HUD · Clutch · petalTongue  
 **DATE:** 2026-12-12  
 **RESPONDS TO:** `GAIA_QOL_PARALLEL_SURFACE_TASKINGS_2026-12-10`  
-**WAVE F HOLD:** **ACTIVE** — no routing or sitemap changes. Evidence + isolated-dev proposals only.
+**WAVE F HOLD:** **LIFTED 2026-12-12** — `git.primals.eco` (+ `forge.primals.eco`) → Forgejo `:3000`. Evidence complete; routing cutover executed.
 
 ## Architectural acknowledgement
 
@@ -202,11 +202,11 @@ Agree status enum with HUD Trefoil · avoid leaking private infra in anonymous v
 | Action | Allowed now? |
 |---|---|
 | Evidence capture / handoff | **Yes** |
-| Detroit content temporal banner (no routes) | **Yes** (isolated PR) |
-| Interim GitHub/raw or static manifest links | **Yes** (content) |
-| dromedary `git.primals.eco` → Forgejo | **No — hold** |
-| Sitemap / new public paths for graph export | **No — hold** (prefer fix existing `graph.json` deploy) |
-| Forgejo mirror populate (LAN forge) | **Yes** (does not change public DNS routing) |
+| Detroit content temporal banner (no routes) | **Yes** (done) |
+| Interim GitHub/raw or static manifest links | **Yes** (superseded by forge raw) |
+| dromedary `git.primals.eco` → Forgejo | **Done — hold lifted** |
+| Sitemap / new public paths for graph export | Prefer fix existing `graph.json` first (no drive-by sitemap) |
+| Forgejo mirror populate (LAN forge) | **Done** |
 
 ---
 
@@ -225,22 +225,30 @@ Trust but verify. No unauthorized publication beyond this handoff.
 
 ## Execution log — 2026-12-12 (eastGate)
 
-Wave F hold still **ACTIVE** for DNS/routing/sitemap. Local/static/content + LAN Forgejo populate executed.
+Wave F hold **LIFTED**. Local/static/content + LAN Forgejo populate + public routing cutover executed.
 
 | Task | Status | Deployed evidence |
 |---|---|---|
 | DET-02 | **Done (local deploy)** | `https://detroit.primals.eco/path/voters/` shows Status table (as of 2026-12-12), re-elected + citations; historical prose preserved under labeled section. |
-| DET-01 interim | **Done (local deploy)** | `/content-manifest.toml` + `/CITATION.cff` → **200**. Footer/repo links → GitHub. 27 content files rewired off broken `git.primals.eco/publicRecord/detroit`. |
+| DET-01 interim | **Done (local deploy)** | `/content-manifest.toml` + `/CITATION.cff` → **200** on detroit surface. |
 | DET-03 graph | **Partial done** | `/graph.json` → **200** ~19MB real JSON (12,816 nodes / 113,551 edges). `/graph-scope.json` documents namespaces. Site-index wording updated. |
-| Forgejo populate | **Done (LAN)** | `ecoPrimals/publicRecord` + `defendDetroit/publicRecord` no longer empty; raw manifest/CITATION serve on `:3000`. Public `git.primals.eco` still GaiaGate until Wave F routing cutover. |
+| Forgejo populate | **Done (LAN)** | `ecoPrimals/publicRecord` + `defendDetroit/publicRecord` non-empty; raw manifest/CITATION on `:3000`. |
 | NEST-01 | **Done (live /opt/Gaia)** | `ORGAN_LIFE` contract on nestgate.organs: loading/live/unavailable/offline + `data-organ-status` + source/asOf badges. Contract file: `NEST01_ORGAN_LIFECYCLE_CONTRACT.json`. |
+| **Wave F cutover** | **Done (live)** | dromedary site `git.primals.eco` / `www.git.primals.eco` / `forge.primals.eco` → `http://127.0.0.1:3000`. Forgejo `ROOT_URL=https://git.primals.eco/`. Raw manifest/CITATION **200 text/plain** (root_hash / cff-version). **No Aperture JSON 404.** Canonical repo path: `defendDetroit/publicRecord` (old `publicRecord/detroit` remains 404 — templates realigned). Detroit `repo_url` + footers → forge; GitHub kept as mirror/discussions. |
+
+### Wave F regression (2026-12-12)
+
+- `https://git.primals.eco/defendDetroit/publicRecord/raw/branch/main/content-manifest.toml` → **200** `text/plain` 11892 B  
+- `https://git.primals.eco/defendDetroit/publicRecord/raw/branch/main/CITATION.cff` → **200** `text/plain`  
+- `https://git.primals.eco/defendDetroit/publicRecord` → **200** Forgejo HTML  
+- Negative: unknown path returns Forgejo `Not found.` — **not** GaiaGate Aperture JSON  
 
 ### Not committed
 
-Working tree changes under `infra/publicRecord` (and `/opt/Gaia/static/nestgate.html` synced into `primals/GaiaGate/static/nestgate.html`) are **deployed locally** via `zola build` / live static serve. No git commit/push to GitHub unless Northgate requests.
+Working tree changes under `infra/publicRecord`, `primals/dromedary/dromedary.toml`, Forgejo `app.ini`, and nestgate vit annulus are **deployed live**. No git commit/push unless Northgate requests.
 
-### Still blocked by Wave F
+### Post–Wave F notes
 
-- dromedary `git.primals.eco` → Forgejo `:3000`
-- Any sitemap/new-route work
+- Sitemap / new public paths still prefer fixing existing surfaces first (no drive-by sitemap churn).  
+- Old published path `git.primals.eco/publicRecord/detroit` is **not** a Forgejo repo — use `defendDetroit/publicRecord` (or `ecoPrimals/publicRecord`).
 
