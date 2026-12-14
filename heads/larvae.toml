@@ -1,15 +1,6 @@
-# LARVAE amalgam — auto-visible wateringHole head
 name = "LARVAE"
-role = "amalgam_metamorphosis"
+role = "amalgam_metamorphosis_ER"
 updated = "2026-12-04"
+neutron = "threaded_through_larvae"
 law = "Primals are the butterfly. dromedary is the skin. cellMembrane is the crystal. LARVAE is the melt."
-surfaces = ["/larvae", "/chrysalis", "https://hud.primals.eco/"]
-plates = [
-  "larvae-amalgam.json",
-  "larvae-crash-lessons.json",
-  "larvae-wan-outer-hud.json",
-]
-wan_outer_for = "HUD hosting (northGate)"
-body_slice_1 = "GaiaGate HTML/JSON"
-laravel = "deferred"
 fail_closed = true
